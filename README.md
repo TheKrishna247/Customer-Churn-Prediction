@@ -1,7 +1,7 @@
 # Customer Churn Prediction and Retention Optimisation
 
-**Student:** Krishna Tomar
-**Programme:** B.Tech CSE (Data Science & Artificial Intelligence), 3rd Semester
+**Author:** Krishna Tomar. <br>
+**Programme:** B.Tech CSE (Ds/ML)- 3rd Sem<br>
 **GitHub:** https://github.com/TheKrishna247/Customer-Churn-Prediction  
 **Full report:** [`Churn_Prediction_Retention_Report.pdf`](Churn_Prediction_Retention_Report.pdf)
 
