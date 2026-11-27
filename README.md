@@ -1,9 +1,36 @@
 # Customer Churn Prediction and Retention Optimisation
 
-**Student:** Krishna Tomar  |  **Roll no:** 22515000072  
-**Programme:** B.Tech CSE (Data Science & Artificial Intelligence), 3rd Semester 
+**Student:** Krishna Tomar
+**Programme:** B.Tech CSE (Data Science & Artificial Intelligence), 3rd Semester
 **GitHub:** https://github.com/TheKrishna247/Customer-Churn-Prediction  
 **Full report:** [`Churn_Prediction_Retention_Report.pdf`](Churn_Prediction_Retention_Report.pdf)
+
+---
+
+## Summary: problem, solution and results
+
+**The problem:** Of 10,127 credit-card customers, 1,627 (**16.07%**) left the bank. A bank cannot call everyone, so it needs to know *which* customers are about to leave and contact them first.
+
+**How we solved it:**
+
+- Cleaned the data and removed columns that would leak the answer (ID, two target-derived Naive Bayes columns, a redundant balance column).
+- Built a leakage-free pipeline (imputation, scaling, one-hot encoding) and tuned four models with 5-fold cross-validation: Logistic Regression, Decision Tree, Random Forest and XGBoost.
+- Selected XGBoost, tested it once on 2,026 unseen customers, and ranked them into High / Medium / Low risk tiers.
+
+**What we achieved (test set, 2,026 customers):**
+
+| Measure | Result |
+|---|---|
+| Accuracy | **97.29%** |
+| Churners correctly caught (recall) | **91.08%** (296 of 325) |
+| Precision of churn predictions | **91.93%** (26 false alarms) |
+| F1 score / ROC-AUC | **0.915** / **0.993** |
+| Improvement over the Logistic Regression baseline (CV F1) | 0.648 to **0.912** |
+| "Predict nobody leaves" baseline | 83.93% accuracy but **0%** of churners found |
+| Top 10% highest-risk customers (202) | **99%** were real churners |
+| Contacting the top 20% (405 customers) | reaches **96%** of all churners, about **4.8x** better than random contact |
+
+**Important caveat:** the behaviour data covers the same period as the churn label, so the model finds customers who already look disengaged rather than predicting churn early. The retention actions are proposals and have not been tested.
 
 ---
 
@@ -296,13 +323,7 @@ Median values of key features for each prediction outcome:
 
 **What we found:** Missed churners look more like staying customers (more transactions and a higher revolving balance than caught churners). False alarms look more like churners (fewer transactions and a lower balance than correctly identified stayers). The missed group is only 29 customers, so this is an indication, not proof.
 
-```mermaid
-xychart-beta
-    title "Top 10 feature importances (XGBoost)"
-    x-axis ["Trans_Ct", "Revolving_Bal", "Relationship_Cnt", "Trans_Amt", "Platinum", "Ct_Chng", "Months_Inactive", "Amt_Chng", "Contacts", "Gender_F"]
-    y-axis "Importance" 0 --> 0.3
-    bar [0.2642, 0.1106, 0.0865, 0.0740, 0.0596, 0.0462, 0.0409, 0.0314, 0.0293, 0.0231]
-```
+![Top 10 feature importances (XGBoost)](figures/feature_importance.png)
 
 **Usefulness:** Built-in importance shows what the model relied on. It can be misleading when features are related (for example transaction count and amount) and it does not show what causes churn. The `Platinum` value should be read with caution because that group has only 20 customers.
 
