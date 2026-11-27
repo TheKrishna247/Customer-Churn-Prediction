@@ -1,0 +1,2027 @@
+CLIENTNUM,actual_label,churn_score,predicted_class,risk_tier,suggested_action
+714602658,1,0.9999975,1,High,Personal contact about low card use; offer a usage incentive
+771422883,1,0.99999535,1,High,Personal contact about low card use; offer a usage incentive
+718653333,1,0.9999924,1,High,Personal contact about low card use; offer a usage incentive
+809849358,1,0.9999907,1,High,Personal contact about low card use; offer a usage incentive
+712660308,1,0.9999845,1,High,Personal contact about low card use; offer a usage incentive
+708266883,1,0.99997866,1,High,Personal contact about low card use; offer a usage incentive
+710679933,1,0.99997675,1,High,Personal contact about low card use; offer a usage incentive
+718524783,1,0.9999753,1,High,Personal contact about low card use; offer a usage incentive
+778708533,1,0.9999752,1,High,Personal contact about low card use; offer a usage incentive
+720190083,1,0.99997413,1,High,Personal contact about low card use; offer a usage incentive
+714361083,1,0.9999738,1,High,Personal contact about low card use; offer a usage incentive
+713027058,1,0.9999683,1,High,Personal contact about low card use; offer a usage incentive
+717448383,1,0.9999676,1,High,Personal contact about low card use; offer a usage incentive
+711242058,1,0.999967,1,High,Personal contact about low card use; offer a usage incentive
+789513858,1,0.99996495,1,High,Personal contact about low card use; offer a usage incentive
+709560258,1,0.99996424,1,High,Personal contact about low card use; offer a usage incentive
+787665258,1,0.99996114,1,High,Personal contact about low card use; offer a usage incentive
+802460433,1,0.99995637,1,High,Personal contact about low card use; offer a usage incentive
+826709658,1,0.9999515,1,High,Personal contact about low card use; offer a usage incentive
+709711758,1,0.99994576,1,High,Personal contact about low card use; offer a usage incentive
+787482033,1,0.99993837,1,High,Personal contact about low card use; offer a usage incentive
+708496833,1,0.99993527,1,High,Personal contact about low card use; offer a usage incentive
+718939083,1,0.9999286,1,High,Personal contact about low card use; offer a usage incentive
+711232608,1,0.99992836,1,High,Personal contact about low card use; offer a usage incentive
+712578933,1,0.9999261,1,High,Personal contact about low card use; offer a usage incentive
+772073508,1,0.9999232,1,High,Personal contact about low card use; offer a usage incentive
+712627083,1,0.9999088,1,High,Personal contact about low card use; offer a usage incentive
+714581358,1,0.99990845,1,High,Personal contact about low card use; offer a usage incentive
+714919308,1,0.99989784,1,High,Personal contact about low card use; offer a usage incentive
+712843983,1,0.9998919,1,High,Personal contact about low card use; offer a usage incentive
+714503433,1,0.99988914,1,High,Personal contact about low card use; offer a usage incentive
+710155158,1,0.99987733,1,High,Personal contact about low card use; offer a usage incentive
+714294183,1,0.9998654,1,High,Personal contact about low card use; offer a usage incentive
+713253858,1,0.9998634,1,High,Personal contact about low card use; offer a usage incentive
+708384033,1,0.9998616,1,High,Personal contact about low card use; offer a usage incentive
+720128658,1,0.99985754,1,High,Personal contact about low card use; offer a usage incentive
+713144208,1,0.9998574,1,High,Personal contact about low card use; offer a usage incentive
+712979133,1,0.99984145,1,High,Personal contact about low card use; offer a usage incentive
+711551958,1,0.9998385,1,High,Personal contact about low card use; offer a usage incentive
+720551733,1,0.99983764,1,High,Personal contact about low card use; offer a usage incentive
+712795833,1,0.9998287,1,High,Personal contact about low card use; offer a usage incentive
+711382458,1,0.99982363,1,High,Personal contact about low card use; offer a usage incentive
+709465758,0,0.9998216,1,High,Personal contact about low card use; offer a usage incentive
+713347608,1,0.99980694,1,High,Personal contact about low card use; offer a usage incentive
+809440008,1,0.99980193,1,High,Personal contact about low card use; offer a usage incentive
+713025558,1,0.9997844,1,High,Personal contact about low card use; offer a usage incentive
+793608258,1,0.9997787,1,High,Personal contact about low card use; offer a usage incentive
+708953883,1,0.9997693,1,High,Personal contact about low card use; offer a usage incentive
+769438608,1,0.9997422,1,High,Personal contact about low card use; offer a usage incentive
+713373708,1,0.99974006,1,High,Personal contact about low card use; offer a usage incentive
+713847858,1,0.9997304,1,High,Personal contact about low card use; offer a usage incentive
+709649958,1,0.99972934,1,High,Personal contact about low card use; offer a usage incentive
+712235433,1,0.99972016,1,High,Personal contact about low card use; offer a usage incentive
+715570533,1,0.9997117,1,High,Personal contact about low card use; offer a usage incentive
+714006333,1,0.99970573,1,High,Personal contact about low card use; offer a usage incentive
+738899658,1,0.9997036,1,High,Personal contact about low card use; offer a usage incentive
+708373083,1,0.99967,1,High,Personal contact about low card use; offer a usage incentive
+715660308,1,0.99966466,1,High,Personal contact about low card use; offer a usage incentive
+809811858,1,0.99966407,1,High,Personal contact about low card use; offer a usage incentive
+713512308,1,0.9996598,1,High,Personal contact about low card use; offer a usage incentive
+717575958,1,0.9996487,1,High,Personal contact about low card use; offer a usage incentive
+754443033,1,0.99964464,1,High,Personal contact about low card use; offer a usage incentive
+712157958,1,0.999635,1,High,Personal contact about low card use; offer a usage incentive
+772273983,1,0.9996221,1,High,Personal contact about low card use; offer a usage incentive
+717195933,1,0.99959,1,High,Personal contact about low card use; offer a usage incentive
+816476658,1,0.99957913,1,High,Personal contact about low card use; offer a usage incentive
+713823033,1,0.9995684,1,High,Personal contact about low card use; offer a usage incentive
+713668158,1,0.99956745,1,High,Personal contact about low card use; offer a usage incentive
+789964983,1,0.9995517,1,High,Personal contact about low card use; offer a usage incentive
+715076358,1,0.99951947,1,High,Personal contact about low card use; offer a usage incentive
+711237633,1,0.9995034,1,High,Personal contact about low card use; offer a usage incentive
+719694408,1,0.9994766,1,High,Personal contact about low card use; offer a usage incentive
+789560433,1,0.9994748,1,High,Personal contact about low card use; offer a usage incentive
+807136758,1,0.9994711,1,High,Personal contact about low card use; offer a usage incentive
+709987683,1,0.99946576,1,High,Personal contact about low card use; offer a usage incentive
+708874533,1,0.9994444,1,High,Personal contact about low card use; offer a usage incentive
+713114133,1,0.99942905,1,High,Personal contact about low card use; offer a usage incentive
+716987358,1,0.99937516,1,High,Personal contact about low card use; offer a usage incentive
+711267633,1,0.9993729,1,High,Personal contact about low card use; offer a usage incentive
+767404083,1,0.99937254,1,High,Personal contact about low card use; offer a usage incentive
+716136333,1,0.9993425,1,High,Personal contact about low card use; offer a usage incentive
+779310033,1,0.99931526,1,High,Personal contact about low card use; offer a usage incentive
+721233033,1,0.9993082,1,High,Personal contact about low card use; offer a usage incentive
+712562433,1,0.99925977,1,High,Personal contact about low card use; offer a usage incentive
+720827133,1,0.99925953,1,High,Personal contact about low card use; offer a usage incentive
+719318583,1,0.99924505,1,High,Personal contact about low card use; offer a usage incentive
+779844408,1,0.99924433,1,High,Personal contact about low card use; offer a usage incentive
+710570058,1,0.99922884,1,High,Personal contact about low card use; offer a usage incentive
+713104458,1,0.99922454,1,High,Personal contact about low card use; offer a usage incentive
+716315508,1,0.9992169,1,High,Personal contact about low card use; offer a usage incentive
+716893683,1,0.9992137,1,High,Personal contact about low card use; offer a usage incentive
+718731183,1,0.99919945,1,High,Personal contact about low card use; offer a usage incentive
+720062508,1,0.9991955,1,High,Personal contact about low card use; offer a usage incentive
+712434708,1,0.999183,1,High,Personal contact about low card use; offer a usage incentive
+716643033,1,0.99915445,1,High,Personal contact about low card use; offer a usage incentive
+713696808,1,0.9991327,1,High,Personal contact about low card use; offer a usage incentive
+720997383,1,0.999121,1,High,Personal contact about low card use; offer a usage incentive
+769396158,1,0.9990822,1,High,Personal contact about low card use; offer a usage incentive
+802247658,1,0.9990538,1,High,Personal contact about low card use; offer a usage incentive
+713003358,1,0.999041,1,High,Personal contact about low card use; offer a usage incentive
+718152333,1,0.99901164,1,High,Personal contact about low card use; offer a usage incentive
+713685033,1,0.998998,1,High,Personal contact about low card use; offer a usage incentive
+714595983,1,0.9989907,1,High,Personal contact about low card use; offer a usage incentive
+716506083,1,0.998939,1,High,Personal contact about low card use; offer a usage incentive
+717580458,1,0.9989207,1,High,Personal contact about low card use; offer a usage incentive
+719073483,1,0.9988869,1,High,Personal contact about low card use; offer a usage incentive
+713131158,1,0.998792,1,High,Personal contact about low card use; offer a usage incentive
+759584958,1,0.99865794,1,High,Personal contact about low card use; offer a usage incentive
+715321008,1,0.99862516,1,High,Personal contact about low card use; offer a usage incentive
+715406658,1,0.99859005,1,High,Personal contact about low card use; offer a usage incentive
+718452633,1,0.9984848,1,High,Personal contact about low card use; offer a usage incentive
+709996833,1,0.9984603,1,High,Personal contact about low card use; offer a usage incentive
+789122808,1,0.9984553,1,High,Personal contact about low card use; offer a usage incentive
+712721358,1,0.9984478,1,High,Personal contact about low card use; offer a usage incentive
+812218908,1,0.99841356,1,High,Personal contact about low card use; offer a usage incentive
+712046808,1,0.9983663,1,High,Personal contact about low card use; offer a usage incentive
+715294083,1,0.9981481,1,High,Personal contact about low card use; offer a usage incentive
+826245858,1,0.9981444,1,High,Personal contact about low card use; offer a usage incentive
+714960408,1,0.99808913,1,High,Personal contact about low card use; offer a usage incentive
+803115258,1,0.99801624,1,High,Personal contact about low card use; offer a usage incentive
+709319658,1,0.9978594,1,High,Personal contact about low card use; offer a usage incentive
+798022683,1,0.99785244,1,High,Personal contact about low card use; offer a usage incentive
+709309308,1,0.9978231,1,High,Personal contact about low card use; offer a usage incentive
+712927383,1,0.997781,1,High,Personal contact about low card use; offer a usage incentive
+709537683,1,0.9977786,1,High,Personal contact about low card use; offer a usage incentive
+811700058,1,0.997592,1,High,Personal contact about low card use; offer a usage incentive
+711838008,1,0.9975884,1,High,Personal contact about low card use; offer a usage incentive
+828294933,1,0.99742377,1,High,Personal contact about low card use; offer a usage incentive
+710500983,1,0.99722844,1,High,Personal contact about low card use; offer a usage incentive
+779348358,1,0.9970753,1,High,Personal contact about low card use; offer a usage incentive
+717185658,1,0.997072,1,High,Personal contact about low card use; offer a usage incentive
+714045783,1,0.99707174,1,High,Personal contact about low card use; offer a usage incentive
+710555433,1,0.9970546,1,High,Personal contact about low card use; offer a usage incentive
+821889858,1,0.99700195,1,High,Personal contact about low card use; offer a usage incentive
+711816108,1,0.9969072,1,High,Personal contact about low card use; offer a usage incentive
+708888633,1,0.9969041,1,High,Personal contact about low card use; offer a usage incentive
+717502083,1,0.9969003,1,High,Personal contact about low card use; offer a usage incentive
+717042333,1,0.99687433,1,High,Personal contact about low card use; offer a usage incentive
+714962658,1,0.9967918,1,High,Personal contact about low card use; offer a usage incentive
+789095958,1,0.9966619,1,High,Personal contact about low card use; offer a usage incentive
+795784008,1,0.9964741,1,High,Personal contact about low card use; offer a usage incentive
+789241308,1,0.99640167,1,High,Personal contact about low card use; offer a usage incentive
+719123958,1,0.9963504,1,High,Personal contact about low card use; offer a usage incentive
+708564858,1,0.99592197,1,High,Personal contact about low card use; offer a usage incentive
+719519058,1,0.9959032,1,High,Personal contact about low card use; offer a usage incentive
+755996583,1,0.9958746,1,High,Personal contact about low card use; offer a usage incentive
+778506633,1,0.9958146,1,High,Personal contact about low card use; offer a usage incentive
+714938733,1,0.99580777,1,High,Personal contact about low card use; offer a usage incentive
+708385533,1,0.9957569,1,High,Personal contact about low card use; offer a usage incentive
+789942033,1,0.99571496,1,High,Personal contact about low card use; offer a usage incentive
+713492583,1,0.99569124,1,High,Personal contact about low card use; offer a usage incentive
+713952558,1,0.9956909,1,High,Personal contact about low card use; offer a usage incentive
+721228308,1,0.9955858,1,High,Personal contact about low card use; offer a usage incentive
+772137183,1,0.9954176,1,High,Personal contact about low card use; offer a usage incentive
+720508233,1,0.99534947,1,High,Personal contact about low card use; offer a usage incentive
+710819733,1,0.99530125,1,High,Personal contact about low card use; offer a usage incentive
+715799808,1,0.9952952,1,High,Personal contact about low card use; offer a usage incentive
+712110333,1,0.99523723,1,High,Personal contact about low card use; offer a usage incentive
+714443058,1,0.9951173,1,High,Personal contact about low card use; offer a usage incentive
+719018208,1,0.994831,1,High,Personal contact about low card use; offer a usage incentive
+708158133,1,0.99481297,1,High,Personal contact about low card use; offer a usage incentive
+715371108,1,0.9946215,1,High,Personal contact about low card use; offer a usage incentive
+762020133,1,0.99461293,1,High,Personal contact about low card use; offer a usage incentive
+712240083,1,0.9941744,1,High,Personal contact about low card use; offer a usage incentive
+716609433,1,0.99398583,1,High,Personal contact about low card use; offer a usage incentive
+796931508,1,0.9939744,1,High,Personal contact about low card use; offer a usage incentive
+713573508,1,0.9938683,1,High,Personal contact about low card use; offer a usage incentive
+718263108,1,0.9938,1,High,Personal contact about low card use; offer a usage incentive
+715547058,1,0.99337137,1,High,Personal contact about low card use; offer a usage incentive
+719118708,1,0.9933528,1,High,Personal contact about low card use; offer a usage incentive
+713229633,1,0.99326235,1,High,Personal contact about low card use; offer a usage incentive
+719593608,1,0.9927912,1,High,Personal contact about low card use; offer a usage incentive
+712925808,1,0.9925511,1,High,Personal contact about low card use; offer a usage incentive
+717624708,1,0.9923563,1,High,Personal contact about low card use; offer a usage incentive
+716368008,1,0.9921882,1,High,Personal contact about low card use; offer a usage incentive
+779610033,1,0.9921462,1,High,Personal contact about low card use; offer a usage incentive
+715162608,1,0.99194545,1,High,Personal contact about low card use; offer a usage incentive
+794507133,1,0.9918372,1,High,Personal contact about low card use; offer a usage incentive
+708190158,1,0.991831,1,High,Personal contact about low card use; offer a usage incentive
+711535158,1,0.9918182,1,High,Personal contact about low card use; offer a usage incentive
+780511683,1,0.9916242,1,High,Personal contact about low card use; offer a usage incentive
+709444983,1,0.9914949,1,High,Personal contact about low card use; offer a usage incentive
+708702258,1,0.99143887,1,High,Personal contact about low card use; offer a usage incentive
+718675158,1,0.9911528,1,High,Personal contact about low card use; offer a usage incentive
+713755458,1,0.99097943,1,High,Personal contact about low card use; offer a usage incentive
+709534083,1,0.99079144,1,High,Personal contact about low card use; offer a usage incentive
+717208833,1,0.99061465,1,High,Personal contact about low card use; offer a usage incentive
+709170108,1,0.99055344,1,High,Personal contact about low card use; offer a usage incentive
+716434533,1,0.990283,1,High,Personal contact about low card use; offer a usage incentive
+714608583,1,0.9902507,1,High,Personal contact about low card use; offer a usage incentive
+716022258,1,0.98974293,1,High,Personal contact about low card use; offer a usage incentive
+714479358,1,0.98962325,1,High,Personal contact about low card use; offer a usage incentive
+827111283,0,0.98934734,1,High,Personal contact about low card use; offer a usage incentive
+819634233,1,0.988915,1,High,Personal contact about low card use; offer a usage incentive
+714100008,1,0.98862606,1,High,Personal contact about low card use; offer a usage incentive
+711116133,1,0.9885761,1,High,Personal contact about low card use; offer a usage incentive
+714412308,1,0.988514,1,High,Personal contact about low card use; offer a usage incentive
+788739633,1,0.98841363,1,High,Personal contact about low card use; offer a usage incentive
+711122958,1,0.9883873,1,High,Personal contact about low card use; offer a usage incentive
+709213458,1,0.9882246,1,High,Personal contact about low card use; offer a usage incentive
+809599158,1,0.98775315,1,High,Personal contact about low card use; offer a usage incentive
+711801933,1,0.9876796,1,High,Personal contact about low card use; offer a usage incentive
+717074283,1,0.9865566,1,Medium,Usage reminders or a small reward; monitor activity
+714945708,1,0.9861174,1,Medium,Usage reminders or a small reward; monitor activity
+780006783,1,0.98517346,1,Medium,Usage reminders or a small reward; monitor activity
+714615258,1,0.9844215,1,Medium,Usage reminders or a small reward; monitor activity
+708705783,1,0.98414487,1,Medium,Usage reminders or a small reward; monitor activity
+719881533,1,0.9841054,1,Medium,Usage reminders or a small reward; monitor activity
+713314533,1,0.98368937,1,Medium,Usage reminders or a small reward; monitor activity
+816013383,1,0.9827322,1,Medium,Usage reminders or a small reward; monitor activity
+710015733,1,0.98238075,1,Medium,Usage reminders or a small reward; monitor activity
+716573058,1,0.98135525,1,Medium,Usage reminders or a small reward; monitor activity
+710638233,1,0.9809527,1,Medium,Usage reminders or a small reward; monitor activity
+716056158,1,0.9797167,1,Medium,Usage reminders or a small reward; monitor activity
+708319908,1,0.97845376,1,Medium,Usage reminders or a small reward; monitor activity
+771061008,1,0.97790635,1,Medium,Usage reminders or a small reward; monitor activity
+738627708,1,0.9776227,1,Medium,Usage reminders or a small reward; monitor activity
+714477408,1,0.9748478,1,Medium,Usage reminders or a small reward; monitor activity
+806914158,1,0.9745389,1,Medium,Usage reminders or a small reward; monitor activity
+801715383,1,0.974196,1,Medium,Usage reminders or a small reward; monitor activity
+708788583,1,0.9739465,1,Medium,Usage reminders or a small reward; monitor activity
+710754933,1,0.9737864,1,Medium,Usage reminders or a small reward; monitor activity
+709206333,1,0.9737153,1,Medium,Usage reminders or a small reward; monitor activity
+772336458,1,0.973712,1,Medium,Usage reminders or a small reward; monitor activity
+779315508,1,0.9727235,1,Medium,Usage reminders or a small reward; monitor activity
+712579983,0,0.9719059,1,Medium,Usage reminders or a small reward; monitor activity
+718345233,0,0.97081226,1,Medium,Usage reminders or a small reward; monitor activity
+710812533,1,0.9703993,1,Medium,Usage reminders or a small reward; monitor activity
+708736608,1,0.9688146,1,Medium,Usage reminders or a small reward; monitor activity
+720731808,1,0.96733665,1,Medium,Usage reminders or a small reward; monitor activity
+812979408,1,0.96732396,1,Medium,Usage reminders or a small reward; monitor activity
+716657058,0,0.96560216,1,Medium,Usage reminders or a small reward; monitor activity
+781306758,1,0.9646815,1,Medium,Usage reminders or a small reward; monitor activity
+715664808,1,0.9646087,1,Medium,Usage reminders or a small reward; monitor activity
+720330558,1,0.96424717,1,Medium,Usage reminders or a small reward; monitor activity
+709161108,1,0.962682,1,Medium,Usage reminders or a small reward; monitor activity
+719577258,1,0.9570241,1,Medium,Usage reminders or a small reward; monitor activity
+715222533,1,0.95658135,1,Medium,Usage reminders or a small reward; monitor activity
+708498033,1,0.9532249,1,Medium,Usage reminders or a small reward; monitor activity
+779331558,0,0.95279247,1,Medium,Usage reminders or a small reward; monitor activity
+753220383,1,0.9522782,1,Medium,Usage reminders or a small reward; monitor activity
+719038008,0,0.9516075,1,Medium,Usage reminders or a small reward; monitor activity
+826261008,1,0.951587,1,Medium,Usage reminders or a small reward; monitor activity
+787505133,1,0.95060605,1,Medium,Usage reminders or a small reward; monitor activity
+721448283,1,0.94952285,1,Medium,Usage reminders or a small reward; monitor activity
+711794358,1,0.9449496,1,Medium,Usage reminders or a small reward; monitor activity
+717060858,1,0.94457054,1,Medium,Usage reminders or a small reward; monitor activity
+711935283,1,0.9409962,1,Medium,Usage reminders or a small reward; monitor activity
+712924383,1,0.93693525,1,Medium,Usage reminders or a small reward; monitor activity
+720597108,1,0.9354346,1,Medium,Usage reminders or a small reward; monitor activity
+789212883,1,0.93453574,1,Medium,Usage reminders or a small reward; monitor activity
+809951133,1,0.93382233,1,Medium,Usage reminders or a small reward; monitor activity
+711873033,1,0.9313707,1,Medium,Usage reminders or a small reward; monitor activity
+710410158,1,0.93133336,1,Medium,Usage reminders or a small reward; monitor activity
+716354883,1,0.9242868,1,Medium,Usage reminders or a small reward; monitor activity
+714035283,1,0.92401814,1,Medium,Usage reminders or a small reward; monitor activity
+778643733,1,0.92186385,1,Medium,Usage reminders or a small reward; monitor activity
+789469083,0,0.91864884,1,Medium,Usage reminders or a small reward; monitor activity
+708642708,1,0.917986,1,Medium,Usage reminders or a small reward; monitor activity
+714524583,1,0.91415507,1,Medium,Usage reminders or a small reward; monitor activity
+770038983,1,0.9109315,1,Medium,Usage reminders or a small reward; monitor activity
+714052158,1,0.90965706,1,Medium,Usage reminders or a small reward; monitor activity
+720401658,1,0.9082099,1,Medium,Usage reminders or a small reward; monitor activity
+720283758,1,0.9062597,1,Medium,Usage reminders or a small reward; monitor activity
+709547658,1,0.90209264,1,Medium,Usage reminders or a small reward; monitor activity
+709823733,1,0.8999205,1,Medium,Usage reminders or a small reward; monitor activity
+721032633,1,0.8924148,1,Medium,Usage reminders or a small reward; monitor activity
+718342158,1,0.8884961,1,Medium,Usage reminders or a small reward; monitor activity
+789481233,1,0.88212293,1,Medium,Usage reminders or a small reward; monitor activity
+714967233,1,0.87668914,1,Medium,Usage reminders or a small reward; monitor activity
+766821033,1,0.8720291,1,Medium,Usage reminders or a small reward; monitor activity
+719816583,1,0.8676603,1,Medium,Usage reminders or a small reward; monitor activity
+818929158,0,0.8654963,1,Medium,Usage reminders or a small reward; monitor activity
+708536283,1,0.860135,1,Medium,Usage reminders or a small reward; monitor activity
+712010358,1,0.8571203,1,Medium,Usage reminders or a small reward; monitor activity
+720673008,0,0.8507117,1,Medium,Usage reminders or a small reward; monitor activity
+716107158,1,0.84283996,1,Medium,Usage reminders or a small reward; monitor activity
+709173108,1,0.8393483,1,Medium,Usage reminders or a small reward; monitor activity
+712144158,1,0.8381827,1,Medium,Usage reminders or a small reward; monitor activity
+827476983,1,0.8380896,1,Medium,Usage reminders or a small reward; monitor activity
+713934633,1,0.8348089,1,Medium,Usage reminders or a small reward; monitor activity
+713924283,1,0.8346049,1,Medium,Usage reminders or a small reward; monitor activity
+788943333,1,0.8326544,1,Medium,Usage reminders or a small reward; monitor activity
+802668333,1,0.814085,1,Medium,Usage reminders or a small reward; monitor activity
+709707033,1,0.8096864,1,Medium,Usage reminders or a small reward; monitor activity
+753795633,1,0.80532306,1,Medium,Usage reminders or a small reward; monitor activity
+779681433,1,0.79375714,1,Medium,Usage reminders or a small reward; monitor activity
+721427358,1,0.7834961,1,Medium,Usage reminders or a small reward; monitor activity
+822084333,1,0.77574164,1,Medium,Usage reminders or a small reward; monitor activity
+711402333,0,0.7725676,1,Medium,Usage reminders or a small reward; monitor activity
+713796033,1,0.77225876,1,Medium,Usage reminders or a small reward; monitor activity
+710289783,1,0.7659147,1,Medium,Usage reminders or a small reward; monitor activity
+817977933,1,0.7648007,1,Medium,Usage reminders or a small reward; monitor activity
+710641008,0,0.7591768,1,Medium,Usage reminders or a small reward; monitor activity
+714211533,0,0.7468427,1,Medium,Usage reminders or a small reward; monitor activity
+715050408,0,0.7225908,1,Medium,Usage reminders or a small reward; monitor activity
+716565258,0,0.705117,1,Medium,Usage reminders or a small reward; monitor activity
+826513233,0,0.69468963,1,Medium,Usage reminders or a small reward; monitor activity
+805259733,0,0.66351795,1,Medium,Usage reminders or a small reward; monitor activity
+713422083,1,0.66291404,1,Medium,Usage reminders or a small reward; monitor activity
+708298233,1,0.6597661,1,Medium,Usage reminders or a small reward; monitor activity
+751518633,1,0.6597577,1,Medium,Usage reminders or a small reward; monitor activity
+709278258,1,0.65712285,1,Medium,Usage reminders or a small reward; monitor activity
+717171408,0,0.6464266,1,Medium,Usage reminders or a small reward; monitor activity
+772687983,0,0.6412332,1,Medium,Usage reminders or a small reward; monitor activity
+718252533,1,0.6364238,1,Medium,Usage reminders or a small reward; monitor activity
+789144633,0,0.63400376,1,Medium,Usage reminders or a small reward; monitor activity
+769053033,1,0.6220796,1,Medium,Usage reminders or a small reward; monitor activity
+714250908,1,0.6205913,1,Medium,Usage reminders or a small reward; monitor activity
+710411358,1,0.6055404,1,Medium,Usage reminders or a small reward; monitor activity
+788618208,0,0.5961489,1,Medium,Usage reminders or a small reward; monitor activity
+714076683,1,0.58830196,1,Medium,Usage reminders or a small reward; monitor activity
+720770883,0,0.58509266,1,Medium,Usage reminders or a small reward; monitor activity
+718162908,0,0.5784376,1,Medium,Usage reminders or a small reward; monitor activity
+789907533,1,0.5544252,1,Medium,Usage reminders or a small reward; monitor activity
+814459833,0,0.5381135,1,Medium,Usage reminders or a small reward; monitor activity
+717390408,1,0.5286169,1,Medium,Usage reminders or a small reward; monitor activity
+815062383,0,0.52715796,1,Medium,Usage reminders or a small reward; monitor activity
+717915783,1,0.521497,1,Medium,Usage reminders or a small reward; monitor activity
+709005633,1,0.5212682,1,Medium,Usage reminders or a small reward; monitor activity
+719474583,0,0.5209873,1,Medium,Usage reminders or a small reward; monitor activity
+714078558,1,0.5146805,1,Medium,Usage reminders or a small reward; monitor activity
+709106358,0,0.45599207,0,Medium,Usage reminders or a small reward; monitor activity
+721051908,0,0.44294325,0,Medium,Usage reminders or a small reward; monitor activity
+714573258,0,0.43173668,0,Medium,Usage reminders or a small reward; monitor activity
+720462633,0,0.4173269,0,Medium,Usage reminders or a small reward; monitor activity
+817108083,1,0.4172189,0,Medium,Usage reminders or a small reward; monitor activity
+710844408,0,0.4146869,0,Medium,Usage reminders or a small reward; monitor activity
+713639058,1,0.40773454,0,Medium,Usage reminders or a small reward; monitor activity
+821149008,1,0.40757683,0,Medium,Usage reminders or a small reward; monitor activity
+772000533,0,0.3988,0,Medium,Usage reminders or a small reward; monitor activity
+769574883,0,0.3761428,0,Medium,Usage reminders or a small reward; monitor activity
+719826333,0,0.37524936,0,Medium,Usage reminders or a small reward; monitor activity
+808747233,1,0.37299877,0,Medium,Usage reminders or a small reward; monitor activity
+714069858,0,0.3721169,0,Medium,Usage reminders or a small reward; monitor activity
+770632758,0,0.34494913,0,Medium,Usage reminders or a small reward; monitor activity
+714574083,0,0.33887172,0,Medium,Usage reminders or a small reward; monitor activity
+717678408,0,0.33613294,0,Medium,Usage reminders or a small reward; monitor activity
+717975333,0,0.33525732,0,Medium,Usage reminders or a small reward; monitor activity
+714304458,0,0.33388275,0,Medium,Usage reminders or a small reward; monitor activity
+719806233,0,0.3333877,0,Medium,Usage reminders or a small reward; monitor activity
+786557358,0,0.3250377,0,Medium,Usage reminders or a small reward; monitor activity
+718303683,1,0.31516442,0,Medium,Usage reminders or a small reward; monitor activity
+717965808,0,0.3125132,0,Medium,Usage reminders or a small reward; monitor activity
+708931908,0,0.30622578,0,Medium,Usage reminders or a small reward; monitor activity
+780384483,1,0.30310342,0,Medium,Usage reminders or a small reward; monitor activity
+719776608,0,0.2994161,0,Medium,Usage reminders or a small reward; monitor activity
+710905908,0,0.29624018,0,Medium,Usage reminders or a small reward; monitor activity
+779548008,0,0.2810966,0,Medium,Usage reminders or a small reward; monitor activity
+708382083,0,0.28021866,0,Medium,Usage reminders or a small reward; monitor activity
+778574283,0,0.27974975,0,Medium,Usage reminders or a small reward; monitor activity
+779400183,0,0.2736251,0,Medium,Usage reminders or a small reward; monitor activity
+713733633,1,0.2660707,0,Medium,Usage reminders or a small reward; monitor activity
+780201633,1,0.25415578,0,Medium,Usage reminders or a small reward; monitor activity
+827055333,0,0.24208602,0,Medium,Usage reminders or a small reward; monitor activity
+710813733,0,0.23646854,0,Medium,Usage reminders or a small reward; monitor activity
+715345833,0,0.23309137,0,Medium,Usage reminders or a small reward; monitor activity
+715034358,0,0.22984084,0,Medium,Usage reminders or a small reward; monitor activity
+812222208,0,0.22928177,0,Medium,Usage reminders or a small reward; monitor activity
+719358333,0,0.22738777,0,Medium,Usage reminders or a small reward; monitor activity
+771075258,0,0.22629361,0,Medium,Usage reminders or a small reward; monitor activity
+711252258,0,0.21750614,0,Medium,Usage reminders or a small reward; monitor activity
+715424283,0,0.21713684,0,Medium,Usage reminders or a small reward; monitor activity
+778837083,1,0.21002427,0,Medium,Usage reminders or a small reward; monitor activity
+812446158,0,0.20006882,0,Medium,Usage reminders or a small reward; monitor activity
+708655983,0,0.19778834,0,Medium,Usage reminders or a small reward; monitor activity
+755420433,0,0.19471496,0,Medium,Usage reminders or a small reward; monitor activity
+738062658,0,0.19295031,0,Medium,Usage reminders or a small reward; monitor activity
+758211483,0,0.19070077,0,Medium,Usage reminders or a small reward; monitor activity
+778908783,0,0.19009666,0,Medium,Usage reminders or a small reward; monitor activity
+717382608,0,0.18830982,0,Medium,Usage reminders or a small reward; monitor activity
+797169633,0,0.18698037,0,Medium,Usage reminders or a small reward; monitor activity
+713828208,0,0.1865455,0,Medium,Usage reminders or a small reward; monitor activity
+711574008,0,0.18278287,0,Medium,Usage reminders or a small reward; monitor activity
+720973833,0,0.17629175,0,Medium,Usage reminders or a small reward; monitor activity
+719466558,0,0.17499325,0,Medium,Usage reminders or a small reward; monitor activity
+709618308,0,0.17085432,0,Medium,Usage reminders or a small reward; monitor activity
+779187783,0,0.16849361,0,Medium,Usage reminders or a small reward; monitor activity
+778894233,0,0.1672924,0,Medium,Usage reminders or a small reward; monitor activity
+737921733,1,0.16479537,0,Medium,Usage reminders or a small reward; monitor activity
+714916758,0,0.16349563,0,Medium,Usage reminders or a small reward; monitor activity
+790099758,0,0.16299145,0,Medium,Usage reminders or a small reward; monitor activity
+711764733,0,0.16208144,0,Medium,Usage reminders or a small reward; monitor activity
+716924958,1,0.1615304,0,Medium,Usage reminders or a small reward; monitor activity
+794124708,0,0.16138929,0,Medium,Usage reminders or a small reward; monitor activity
+716329383,1,0.1549246,0,Medium,Usage reminders or a small reward; monitor activity
+709879458,0,0.15328713,0,Medium,Usage reminders or a small reward; monitor activity
+715956258,0,0.14848326,0,Medium,Usage reminders or a small reward; monitor activity
+751450008,0,0.14728229,0,Medium,Usage reminders or a small reward; monitor activity
+714317058,0,0.1442904,0,Medium,Usage reminders or a small reward; monitor activity
+717489033,1,0.14045484,0,Medium,Usage reminders or a small reward; monitor activity
+721532583,1,0.13922425,0,Medium,Usage reminders or a small reward; monitor activity
+720863133,0,0.13397211,0,Medium,Usage reminders or a small reward; monitor activity
+711349083,0,0.13391002,0,Medium,Usage reminders or a small reward; monitor activity
+713779908,0,0.13008235,0,Medium,Usage reminders or a small reward; monitor activity
+826723308,0,0.12618096,0,Medium,Usage reminders or a small reward; monitor activity
+794675058,1,0.12176583,0,Medium,Usage reminders or a small reward; monitor activity
+778228458,0,0.121728815,0,Medium,Usage reminders or a small reward; monitor activity
+712765158,0,0.12132523,0,Medium,Usage reminders or a small reward; monitor activity
+782802033,1,0.11967902,0,Medium,Usage reminders or a small reward; monitor activity
+816312633,0,0.11813514,0,Medium,Usage reminders or a small reward; monitor activity
+789530208,0,0.11631632,0,Medium,Usage reminders or a small reward; monitor activity
+716875083,0,0.11354113,0,Medium,Usage reminders or a small reward; monitor activity
+792864858,0,0.10977698,0,Medium,Usage reminders or a small reward; monitor activity
+719091333,0,0.10818219,0,Medium,Usage reminders or a small reward; monitor activity
+715898058,0,0.1049226,0,Medium,Usage reminders or a small reward; monitor activity
+709793133,0,0.10243805,0,Medium,Usage reminders or a small reward; monitor activity
+797414733,0,0.10226646,0,Medium,Usage reminders or a small reward; monitor activity
+712378983,1,0.09500453,0,Medium,Usage reminders or a small reward; monitor activity
+715043508,0,0.09399087,0,Medium,Usage reminders or a small reward; monitor activity
+709986633,0,0.09251401,0,Medium,Usage reminders or a small reward; monitor activity
+718418958,1,0.08918835,0,Medium,Usage reminders or a small reward; monitor activity
+713597658,1,0.08898417,0,Medium,Usage reminders or a small reward; monitor activity
+716697708,1,0.087264374,0,Medium,Usage reminders or a small reward; monitor activity
+778386033,0,0.08626638,0,Medium,Usage reminders or a small reward; monitor activity
+712612233,0,0.08588598,0,Medium,Usage reminders or a small reward; monitor activity
+716939358,0,0.08494101,0,Medium,Usage reminders or a small reward; monitor activity
+716800908,0,0.07820578,0,Medium,Usage reminders or a small reward; monitor activity
+766006758,0,0.07692866,0,Medium,Usage reminders or a small reward; monitor activity
+719629308,1,0.07660256,0,Medium,Usage reminders or a small reward; monitor activity
+716864733,0,0.07584665,0,Medium,Usage reminders or a small reward; monitor activity
+716944983,0,0.07408727,0,Medium,Usage reminders or a small reward; monitor activity
+784719708,0,0.07376889,0,Medium,Usage reminders or a small reward; monitor activity
+713128833,0,0.07256807,0,Medium,Usage reminders or a small reward; monitor activity
+717030633,0,0.07171973,0,Medium,Usage reminders or a small reward; monitor activity
+789611283,0,0.06952075,0,Medium,Usage reminders or a small reward; monitor activity
+713047608,1,0.069340356,0,Medium,Usage reminders or a small reward; monitor activity
+721500108,0,0.068676755,0,Medium,Usage reminders or a small reward; monitor activity
+714187533,0,0.067424856,0,Medium,Usage reminders or a small reward; monitor activity
+795237183,0,0.066002466,0,Medium,Usage reminders or a small reward; monitor activity
+717623583,0,0.06164925,0,Medium,Usage reminders or a small reward; monitor activity
+820587258,0,0.060245454,0,Medium,Usage reminders or a small reward; monitor activity
+713133258,0,0.058870617,0,Medium,Usage reminders or a small reward; monitor activity
+768848658,0,0.057312816,0,Medium,Usage reminders or a small reward; monitor activity
+748503708,0,0.05691657,0,Medium,Usage reminders or a small reward; monitor activity
+719739108,0,0.055724055,0,Medium,Usage reminders or a small reward; monitor activity
+720179883,0,0.054357328,0,Medium,Usage reminders or a small reward; monitor activity
+710061783,1,0.053103615,0,Medium,Usage reminders or a small reward; monitor activity
+794498733,0,0.052285574,0,Medium,Usage reminders or a small reward; monitor activity
+768687183,0,0.050365206,0,Medium,Usage reminders or a small reward; monitor activity
+710725383,0,0.0503443,0,Medium,Usage reminders or a small reward; monitor activity
+715102308,0,0.05031141,0,Medium,Usage reminders or a small reward; monitor activity
+825767658,0,0.047962893,0,Medium,Usage reminders or a small reward; monitor activity
+708907833,0,0.047920726,0,Medium,Usage reminders or a small reward; monitor activity
+713580633,0,0.04764641,0,Medium,Usage reminders or a small reward; monitor activity
+780056733,0,0.044992875,0,Medium,Usage reminders or a small reward; monitor activity
+713134458,0,0.04483814,0,Medium,Usage reminders or a small reward; monitor activity
+809818008,0,0.042588394,0,Medium,Usage reminders or a small reward; monitor activity
+780557658,0,0.042026453,0,Medium,Usage reminders or a small reward; monitor activity
+798110358,0,0.041405182,0,Medium,Usage reminders or a small reward; monitor activity
+717561108,0,0.04101942,0,Medium,Usage reminders or a small reward; monitor activity
+712589658,0,0.04070876,0,Medium,Usage reminders or a small reward; monitor activity
+710706558,0,0.040629547,0,Medium,Usage reminders or a small reward; monitor activity
+718464258,0,0.039403427,0,Medium,Usage reminders or a small reward; monitor activity
+717866133,0,0.03886471,0,Medium,Usage reminders or a small reward; monitor activity
+793550958,0,0.03830199,0,Medium,Usage reminders or a small reward; monitor activity
+788699808,0,0.03824408,0,Medium,Usage reminders or a small reward; monitor activity
+712164333,1,0.03791483,0,Medium,Usage reminders or a small reward; monitor activity
+714548733,0,0.037645224,0,Medium,Usage reminders or a small reward; monitor activity
+711339258,0,0.03730408,0,Medium,Usage reminders or a small reward; monitor activity
+711000933,0,0.036120016,0,Medium,Usage reminders or a small reward; monitor activity
+774437583,0,0.03608866,0,Medium,Usage reminders or a small reward; monitor activity
+712902483,0,0.033721317,0,Medium,Usage reminders or a small reward; monitor activity
+713231658,0,0.033530604,0,Medium,Usage reminders or a small reward; monitor activity
+711866358,0,0.03283307,0,Medium,Usage reminders or a small reward; monitor activity
+793636308,0,0.0313255,0,Medium,Usage reminders or a small reward; monitor activity
+711039633,0,0.0312993,0,Medium,Usage reminders or a small reward; monitor activity
+717600483,0,0.031283554,0,Medium,Usage reminders or a small reward; monitor activity
+770817783,0,0.031236319,0,Medium,Usage reminders or a small reward; monitor activity
+715511658,0,0.031217776,0,Medium,Usage reminders or a small reward; monitor activity
+710635083,0,0.029987115,0,Medium,Usage reminders or a small reward; monitor activity
+780126033,1,0.029548066,0,Medium,Usage reminders or a small reward; monitor activity
+788761608,0,0.02926443,0,Medium,Usage reminders or a small reward; monitor activity
+711724083,1,0.028811954,0,Medium,Usage reminders or a small reward; monitor activity
+770721858,0,0.028782075,0,Medium,Usage reminders or a small reward; monitor activity
+715732533,1,0.028339019,0,Medium,Usage reminders or a small reward; monitor activity
+787565433,0,0.027768897,0,Medium,Usage reminders or a small reward; monitor activity
+720648483,0,0.02761288,0,Medium,Usage reminders or a small reward; monitor activity
+714435408,0,0.027421858,0,Medium,Usage reminders or a small reward; monitor activity
+719686458,0,0.027409475,0,Medium,Usage reminders or a small reward; monitor activity
+718803333,0,0.027211642,0,Medium,Usage reminders or a small reward; monitor activity
+718921683,0,0.026691582,0,Medium,Usage reminders or a small reward; monitor activity
+711029358,0,0.026243754,0,Medium,Usage reminders or a small reward; monitor activity
+717013383,0,0.025800835,0,Medium,Usage reminders or a small reward; monitor activity
+709104333,0,0.025731424,0,Medium,Usage reminders or a small reward; monitor activity
+788812608,0,0.025367327,0,Medium,Usage reminders or a small reward; monitor activity
+788719533,0,0.02490464,0,Medium,Usage reminders or a small reward; monitor activity
+785387883,0,0.024725942,0,Medium,Usage reminders or a small reward; monitor activity
+715992558,0,0.024532558,0,Medium,Usage reminders or a small reward; monitor activity
+709839858,0,0.024439052,0,Medium,Usage reminders or a small reward; monitor activity
+720618033,0,0.022696901,0,Medium,Usage reminders or a small reward; monitor activity
+713287608,0,0.022580944,0,Medium,Usage reminders or a small reward; monitor activity
+712710708,0,0.022532629,0,Medium,Usage reminders or a small reward; monitor activity
+708404883,0,0.022405012,0,Medium,Usage reminders or a small reward; monitor activity
+808796208,0,0.022391334,0,Medium,Usage reminders or a small reward; monitor activity
+709979583,0,0.02167538,0,Medium,Usage reminders or a small reward; monitor activity
+716297658,0,0.021452501,0,Medium,Usage reminders or a small reward; monitor activity
+811571733,0,0.02121187,0,Medium,Usage reminders or a small reward; monitor activity
+789556533,0,0.02093685,0,Medium,Usage reminders or a small reward; monitor activity
+819002508,0,0.020672072,0,Medium,Usage reminders or a small reward; monitor activity
+708727983,0,0.020436756,0,Medium,Usage reminders or a small reward; monitor activity
+755262933,0,0.020187475,0,Medium,Usage reminders or a small reward; monitor activity
+720904233,0,0.020171229,0,Medium,Usage reminders or a small reward; monitor activity
+755273658,0,0.019825635,0,Medium,Usage reminders or a small reward; monitor activity
+754671558,0,0.019555546,0,Medium,Usage reminders or a small reward; monitor activity
+716225433,0,0.01955288,0,Medium,Usage reminders or a small reward; monitor activity
+794562783,0,0.019462885,0,Medium,Usage reminders or a small reward; monitor activity
+708902883,0,0.019193113,0,Medium,Usage reminders or a small reward; monitor activity
+709150608,0,0.01911368,0,Medium,Usage reminders or a small reward; monitor activity
+717203958,0,0.019060941,0,Medium,Usage reminders or a small reward; monitor activity
+718699683,0,0.019042494,0,Medium,Usage reminders or a small reward; monitor activity
+709363383,0,0.018777888,0,Medium,Usage reminders or a small reward; monitor activity
+717657333,0,0.018737625,0,Medium,Usage reminders or a small reward; monitor activity
+721265883,0,0.018096734,0,Medium,Usage reminders or a small reward; monitor activity
+803805483,0,0.018063106,0,Medium,Usage reminders or a small reward; monitor activity
+772776033,0,0.017716615,0,Medium,Usage reminders or a small reward; monitor activity
+713630733,0,0.017278438,0,Medium,Usage reminders or a small reward; monitor activity
+711397533,0,0.017171975,0,Medium,Usage reminders or a small reward; monitor activity
+719898108,0,0.017124873,0,Medium,Usage reminders or a small reward; monitor activity
+804337233,0,0.017094858,0,Medium,Usage reminders or a small reward; monitor activity
+717491058,0,0.01692171,0,Medium,Usage reminders or a small reward; monitor activity
+817086783,0,0.016854543,0,Medium,Usage reminders or a small reward; monitor activity
+717327783,0,0.016828584,0,Medium,Usage reminders or a small reward; monitor activity
+758765808,0,0.016644089,0,Medium,Usage reminders or a small reward; monitor activity
+715921758,0,0.016331332,0,Medium,Usage reminders or a small reward; monitor activity
+709220583,0,0.016330007,0,Medium,Usage reminders or a small reward; monitor activity
+817197333,0,0.016185535,0,Medium,Usage reminders or a small reward; monitor activity
+756065433,0,0.015672144,0,Medium,Usage reminders or a small reward; monitor activity
+789485433,0,0.015387773,0,Medium,Usage reminders or a small reward; monitor activity
+709275558,0,0.015337765,0,Medium,Usage reminders or a small reward; monitor activity
+711861258,0,0.015184835,0,Medium,Usage reminders or a small reward; monitor activity
+772313358,0,0.014796039,0,Medium,Usage reminders or a small reward; monitor activity
+783561558,0,0.014663,0,Medium,Usage reminders or a small reward; monitor activity
+772725408,0,0.0144129135,0,Medium,Usage reminders or a small reward; monitor activity
+771429408,0,0.014177817,0,Medium,Usage reminders or a small reward; monitor activity
+816829608,0,0.0136830285,0,Medium,Usage reminders or a small reward; monitor activity
+719514783,0,0.0136511065,0,Medium,Usage reminders or a small reward; monitor activity
+711635358,0,0.013413582,0,Medium,Usage reminders or a small reward; monitor activity
+794665608,0,0.013329179,0,Medium,Usage reminders or a small reward; monitor activity
+718244958,0,0.013056762,0,Medium,Usage reminders or a small reward; monitor activity
+772360683,0,0.012995268,0,Medium,Usage reminders or a small reward; monitor activity
+711326583,0,0.012917062,0,Medium,Usage reminders or a small reward; monitor activity
+827631483,0,0.012884394,0,Medium,Usage reminders or a small reward; monitor activity
+709230708,0,0.012724787,0,Medium,Usage reminders or a small reward; monitor activity
+719876808,0,0.012668587,0,Medium,Usage reminders or a small reward; monitor activity
+719554758,0,0.012460287,0,Medium,Usage reminders or a small reward; monitor activity
+712489158,0,0.012417667,0,Medium,Usage reminders or a small reward; monitor activity
+721212258,0,0.012171254,0,Medium,Usage reminders or a small reward; monitor activity
+718958583,1,0.0120774815,0,Medium,Usage reminders or a small reward; monitor activity
+818926833,0,0.0117184175,0,Medium,Usage reminders or a small reward; monitor activity
+820383558,0,0.0115496265,0,Medium,Usage reminders or a small reward; monitor activity
+808681158,0,0.011382064,0,Medium,Usage reminders or a small reward; monitor activity
+708104658,0,0.011366333,0,Medium,Usage reminders or a small reward; monitor activity
+712361583,0,0.011178938,0,Medium,Usage reminders or a small reward; monitor activity
+721163133,0,0.0108058015,0,Medium,Usage reminders or a small reward; monitor activity
+714011358,0,0.010707629,0,Medium,Usage reminders or a small reward; monitor activity
+710975883,0,0.010631475,0,Medium,Usage reminders or a small reward; monitor activity
+778968408,0,0.0105836075,0,Medium,Usage reminders or a small reward; monitor activity
+719737833,0,0.010490646,0,Medium,Usage reminders or a small reward; monitor activity
+718394658,0,0.010485568,0,Medium,Usage reminders or a small reward; monitor activity
+712899333,0,0.01048087,0,Medium,Usage reminders or a small reward; monitor activity
+716365233,0,0.010318671,0,Medium,Usage reminders or a small reward; monitor activity
+779783508,0,0.0102454685,0,Medium,Usage reminders or a small reward; monitor activity
+720050208,0,0.010166332,0,Medium,Usage reminders or a small reward; monitor activity
+717585858,0,0.00977118,0,Medium,Usage reminders or a small reward; monitor activity
+711315783,0,0.009574033,0,Medium,Usage reminders or a small reward; monitor activity
+779612808,0,0.00950638,0,Medium,Usage reminders or a small reward; monitor activity
+710202783,0,0.0094218645,0,Medium,Usage reminders or a small reward; monitor activity
+713652783,0,0.009367525,0,Medium,Usage reminders or a small reward; monitor activity
+720964683,0,0.009223312,0,Medium,Usage reminders or a small reward; monitor activity
+715347783,0,0.00899053,0,Medium,Usage reminders or a small reward; monitor activity
+710084883,0,0.008932499,0,Medium,Usage reminders or a small reward; monitor activity
+816078708,0,0.00885936,0,Medium,Usage reminders or a small reward; monitor activity
+721217283,0,0.008641298,0,Medium,Usage reminders or a small reward; monitor activity
+788791383,0,0.008635875,0,Medium,Usage reminders or a small reward; monitor activity
+710159658,0,0.0086096935,0,Medium,Usage reminders or a small reward; monitor activity
+779809908,0,0.00857087,0,Medium,Usage reminders or a small reward; monitor activity
+718504983,0,0.008558214,0,Medium,Usage reminders or a small reward; monitor activity
+771976683,0,0.008431778,0,Medium,Usage reminders or a small reward; monitor activity
+709952658,0,0.008412711,0,Medium,Usage reminders or a small reward; monitor activity
+710428308,0,0.008331089,0,Medium,Usage reminders or a small reward; monitor activity
+715783758,0,0.00833092,0,Medium,Usage reminders or a small reward; monitor activity
+717831783,0,0.008264217,0,Medium,Usage reminders or a small reward; monitor activity
+820108008,0,0.008225215,0,Medium,Usage reminders or a small reward; monitor activity
+721349883,0,0.008144723,0,Medium,Usage reminders or a small reward; monitor activity
+767333808,0,0.008037069,0,Medium,Usage reminders or a small reward; monitor activity
+718899708,0,0.007890241,0,Medium,Usage reminders or a small reward; monitor activity
+785119833,0,0.0078451745,0,Medium,Usage reminders or a small reward; monitor activity
+788772708,0,0.0077285836,0,Medium,Usage reminders or a small reward; monitor activity
+780237033,0,0.007653218,0,Medium,Usage reminders or a small reward; monitor activity
+814181433,0,0.007613828,0,Medium,Usage reminders or a small reward; monitor activity
+795844983,0,0.007388305,0,Medium,Usage reminders or a small reward; monitor activity
+712420833,0,0.00727603,0,Medium,Usage reminders or a small reward; monitor activity
+717234183,0,0.007249365,0,Medium,Usage reminders or a small reward; monitor activity
+713761608,0,0.0071945335,0,Medium,Usage reminders or a small reward; monitor activity
+787539333,0,0.007193631,0,Medium,Usage reminders or a small reward; monitor activity
+709554483,0,0.0071141836,0,Medium,Usage reminders or a small reward; monitor activity
+711679533,0,0.007102374,0,Medium,Usage reminders or a small reward; monitor activity
+827888433,0,0.0070608356,0,Medium,Usage reminders or a small reward; monitor activity
+714864333,1,0.007027477,0,Medium,Usage reminders or a small reward; monitor activity
+708358683,0,0.007002923,0,Medium,Usage reminders or a small reward; monitor activity
+709747308,0,0.0069511775,0,Medium,Usage reminders or a small reward; monitor activity
+716366208,0,0.0069493908,0,Medium,Usage reminders or a small reward; monitor activity
+715870758,0,0.0069402843,0,Medium,Usage reminders or a small reward; monitor activity
+721502958,0,0.006917141,0,Medium,Usage reminders or a small reward; monitor activity
+716971833,0,0.0068541635,0,Medium,Usage reminders or a small reward; monitor activity
+721344858,0,0.006732724,0,Medium,Usage reminders or a small reward; monitor activity
+709985133,0,0.0066309627,0,Low,Normal service and regular re-scoring
+721434483,0,0.0066097453,0,Low,Normal service and regular re-scoring
+713325108,0,0.0064065885,0,Low,Normal service and regular re-scoring
+778231983,0,0.0063678357,0,Low,Normal service and regular re-scoring
+709861008,0,0.0063439244,0,Low,Normal service and regular re-scoring
+710872233,0,0.006325978,0,Low,Normal service and regular re-scoring
+713536158,0,0.006318022,0,Low,Normal service and regular re-scoring
+718866633,0,0.006317504,0,Low,Normal service and regular re-scoring
+717661908,0,0.0062975213,0,Low,Normal service and regular re-scoring
+711809283,0,0.006281997,0,Low,Normal service and regular re-scoring
+801709308,0,0.006238066,0,Low,Normal service and regular re-scoring
+788610258,0,0.0062359143,0,Low,Normal service and regular re-scoring
+720467583,0,0.0062033054,0,Low,Normal service and regular re-scoring
+714320358,0,0.0061800173,0,Low,Normal service and regular re-scoring
+709103358,0,0.006086801,0,Low,Normal service and regular re-scoring
+817293258,0,0.0059323907,0,Low,Normal service and regular re-scoring
+817144458,0,0.0059211026,0,Low,Normal service and regular re-scoring
+712405908,0,0.0058662477,0,Low,Normal service and regular re-scoring
+710014683,0,0.0058601466,0,Low,Normal service and regular re-scoring
+711655683,0,0.0058368803,0,Low,Normal service and regular re-scoring
+716045508,0,0.0058073425,0,Low,Normal service and regular re-scoring
+794682483,0,0.0055877916,0,Low,Normal service and regular re-scoring
+712319058,0,0.005299816,0,Low,Normal service and regular re-scoring
+720096558,0,0.005140928,0,Low,Normal service and regular re-scoring
+719337408,0,0.0050979992,0,Low,Normal service and regular re-scoring
+715601808,0,0.0050538206,0,Low,Normal service and regular re-scoring
+716378658,0,0.005024548,0,Low,Normal service and regular re-scoring
+716101308,0,0.005010339,0,Low,Normal service and regular re-scoring
+720497958,0,0.00495819,0,Low,Normal service and regular re-scoring
+717513933,0,0.0049110465,0,Low,Normal service and regular re-scoring
+789690483,0,0.00490059,0,Low,Normal service and regular re-scoring
+709625733,0,0.004891613,0,Low,Normal service and regular re-scoring
+708160008,0,0.004821883,0,Low,Normal service and regular re-scoring
+718379358,0,0.0047735753,0,Low,Normal service and regular re-scoring
+708334158,0,0.004770312,0,Low,Normal service and regular re-scoring
+719854008,0,0.004766605,0,Low,Normal service and regular re-scoring
+789307833,0,0.0047564274,0,Low,Normal service and regular re-scoring
+714425283,0,0.0046788347,0,Low,Normal service and regular re-scoring
+772116408,0,0.0046637235,0,Low,Normal service and regular re-scoring
+721062408,0,0.0046201716,0,Low,Normal service and regular re-scoring
+719601708,0,0.004589193,0,Low,Normal service and regular re-scoring
+716462658,0,0.0044296794,0,Low,Normal service and regular re-scoring
+715479483,0,0.004354982,0,Low,Normal service and regular re-scoring
+716210283,0,0.004343642,0,Low,Normal service and regular re-scoring
+715958583,0,0.004306199,0,Low,Normal service and regular re-scoring
+719019483,0,0.004295852,0,Low,Normal service and regular re-scoring
+711008508,0,0.0042830966,0,Low,Normal service and regular re-scoring
+721181883,0,0.004256761,0,Low,Normal service and regular re-scoring
+769892058,0,0.004246486,0,Low,Normal service and regular re-scoring
+710854008,0,0.0041639186,0,Low,Normal service and regular re-scoring
+708829758,0,0.004093332,0,Low,Normal service and regular re-scoring
+710404533,0,0.004083322,0,Low,Normal service and regular re-scoring
+778973658,0,0.0040448452,0,Low,Normal service and regular re-scoring
+720659283,0,0.004006166,0,Low,Normal service and regular re-scoring
+719634408,0,0.0039235167,0,Low,Normal service and regular re-scoring
+778172583,0,0.003901675,0,Low,Normal service and regular re-scoring
+779608083,0,0.0038970637,0,Low,Normal service and regular re-scoring
+769935783,0,0.003794849,0,Low,Normal service and regular re-scoring
+709108533,0,0.0037942377,0,Low,Normal service and regular re-scoring
+710790258,0,0.0037691037,0,Low,Normal service and regular re-scoring
+710795883,0,0.0037657623,0,Low,Normal service and regular re-scoring
+803421108,0,0.0037415314,0,Low,Normal service and regular re-scoring
+711615933,0,0.0036765733,0,Low,Normal service and regular re-scoring
+787532808,0,0.0036543822,0,Low,Normal service and regular re-scoring
+708928908,0,0.003650726,0,Low,Normal service and regular re-scoring
+710893533,0,0.003646947,0,Low,Normal service and regular re-scoring
+719583558,0,0.0036195249,0,Low,Normal service and regular re-scoring
+773383158,0,0.003602189,0,Low,Normal service and regular re-scoring
+717321783,0,0.0035793467,0,Low,Normal service and regular re-scoring
+717177783,0,0.0035607999,0,Low,Normal service and regular re-scoring
+721179708,0,0.003539115,0,Low,Normal service and regular re-scoring
+716549058,0,0.003512521,0,Low,Normal service and regular re-scoring
+717400533,0,0.00349508,0,Low,Normal service and regular re-scoring
+810868758,0,0.0034915342,0,Low,Normal service and regular re-scoring
+714148758,0,0.0034711966,0,Low,Normal service and regular re-scoring
+714909108,0,0.0034642268,0,Low,Normal service and regular re-scoring
+719654283,0,0.0034632145,0,Low,Normal service and regular re-scoring
+787475433,0,0.0034326462,0,Low,Normal service and regular re-scoring
+814571058,0,0.0034180328,0,Low,Normal service and regular re-scoring
+778747608,0,0.0033948147,0,Low,Normal service and regular re-scoring
+809459733,0,0.0033284114,0,Low,Normal service and regular re-scoring
+769720683,0,0.0033228195,0,Low,Normal service and regular re-scoring
+708553008,0,0.003269321,0,Low,Normal service and regular re-scoring
+717192933,0,0.0032359618,0,Low,Normal service and regular re-scoring
+799026633,0,0.0031555013,0,Low,Normal service and regular re-scoring
+713396358,0,0.003141377,0,Low,Normal service and regular re-scoring
+794514108,0,0.0031096514,0,Low,Normal service and regular re-scoring
+806824908,0,0.003087911,0,Low,Normal service and regular re-scoring
+789599283,0,0.0030760162,0,Low,Normal service and regular re-scoring
+717189183,0,0.0030650424,0,Low,Normal service and regular re-scoring
+719400108,0,0.0030608417,0,Low,Normal service and regular re-scoring
+788912658,0,0.0029670887,0,Low,Normal service and regular re-scoring
+787543008,0,0.0029560977,0,Low,Normal service and regular re-scoring
+717517758,0,0.0029203005,0,Low,Normal service and regular re-scoring
+711964533,0,0.0028677231,0,Low,Normal service and regular re-scoring
+713177808,0,0.0028382433,0,Low,Normal service and regular re-scoring
+712863183,0,0.0027926618,0,Low,Normal service and regular re-scoring
+716793108,0,0.0027597684,0,Low,Normal service and regular re-scoring
+813901458,0,0.0027239837,0,Low,Normal service and regular re-scoring
+713036208,0,0.0026813732,0,Low,Normal service and regular re-scoring
+789368658,0,0.0026177557,0,Low,Normal service and regular re-scoring
+711947358,0,0.0026111943,0,Low,Normal service and regular re-scoring
+807141183,0,0.0026017234,0,Low,Normal service and regular re-scoring
+739021908,0,0.002585263,0,Low,Normal service and regular re-scoring
+716460933,0,0.0025537617,0,Low,Normal service and regular re-scoring
+719469333,0,0.002547314,0,Low,Normal service and regular re-scoring
+721486908,0,0.002490335,0,Low,Normal service and regular re-scoring
+709752183,0,0.0024451343,0,Low,Normal service and regular re-scoring
+719216508,0,0.0024420586,0,Low,Normal service and regular re-scoring
+713579733,0,0.002426426,0,Low,Normal service and regular re-scoring
+720236433,0,0.0024259768,0,Low,Normal service and regular re-scoring
+709716258,0,0.0024197535,0,Low,Normal service and regular re-scoring
+710218233,0,0.0023837993,0,Low,Normal service and regular re-scoring
+717127083,0,0.0023633477,0,Low,Normal service and regular re-scoring
+716511483,0,0.0023468507,0,Low,Normal service and regular re-scoring
+708332808,0,0.0023362527,0,Low,Normal service and regular re-scoring
+819109308,0,0.0023234189,0,Low,Normal service and regular re-scoring
+714893733,0,0.0022996606,0,Low,Normal service and regular re-scoring
+769985883,0,0.0022992175,0,Low,Normal service and regular re-scoring
+797166633,0,0.0022905522,0,Low,Normal service and regular re-scoring
+788709408,0,0.0022817152,0,Low,Normal service and regular re-scoring
+714363858,0,0.0022803685,0,Low,Normal service and regular re-scoring
+710763783,0,0.0022709602,0,Low,Normal service and regular re-scoring
+789167658,0,0.0022656226,0,Low,Normal service and regular re-scoring
+719679858,0,0.0022574016,0,Low,Normal service and regular re-scoring
+715503558,0,0.0022444841,0,Low,Normal service and regular re-scoring
+788832033,0,0.0022293578,0,Low,Normal service and regular re-scoring
+720650208,0,0.0022139214,0,Low,Normal service and regular re-scoring
+772202058,0,0.0021734277,0,Low,Normal service and regular re-scoring
+711064008,0,0.002168764,0,Low,Normal service and regular re-scoring
+778346283,0,0.002164356,0,Low,Normal service and regular re-scoring
+714286383,0,0.002163839,0,Low,Normal service and regular re-scoring
+714700158,0,0.0021605233,0,Low,Normal service and regular re-scoring
+716277558,0,0.0021208974,0,Low,Normal service and regular re-scoring
+708637758,0,0.0021190443,0,Low,Normal service and regular re-scoring
+779210283,0,0.00210868,0,Low,Normal service and regular re-scoring
+716739258,0,0.0021054267,0,Low,Normal service and regular re-scoring
+779725833,0,0.002104381,0,Low,Normal service and regular re-scoring
+778573233,0,0.0020975799,0,Low,Normal service and regular re-scoring
+714311583,0,0.0020828191,0,Low,Normal service and regular re-scoring
+709446783,0,0.002007393,0,Low,Normal service and regular re-scoring
+712165308,0,0.0020019475,0,Low,Normal service and regular re-scoring
+719781183,0,0.001970781,0,Low,Normal service and regular re-scoring
+778885158,0,0.001961109,0,Low,Normal service and regular re-scoring
+712470033,0,0.0019405744,0,Low,Normal service and regular re-scoring
+708761733,0,0.0019162064,0,Low,Normal service and regular re-scoring
+709545333,0,0.0019123564,0,Low,Normal service and regular re-scoring
+716094333,0,0.0019102987,0,Low,Normal service and regular re-scoring
+712060158,0,0.0018979477,0,Low,Normal service and regular re-scoring
+717765183,0,0.0018977851,0,Low,Normal service and regular re-scoring
+816596583,0,0.0018788223,0,Low,Normal service and regular re-scoring
+710745633,0,0.0018702985,0,Low,Normal service and regular re-scoring
+788122533,0,0.0018439526,0,Low,Normal service and regular re-scoring
+821339433,0,0.0018425972,0,Low,Normal service and regular re-scoring
+711109908,0,0.0018403104,0,Low,Normal service and regular re-scoring
+787595658,0,0.0018385095,0,Low,Normal service and regular re-scoring
+718665933,0,0.001829231,0,Low,Normal service and regular re-scoring
+720076458,0,0.0017982005,0,Low,Normal service and regular re-scoring
+710303208,0,0.0017514443,0,Low,Normal service and regular re-scoring
+801728658,0,0.0017499835,0,Low,Normal service and regular re-scoring
+712881483,0,0.0017455467,0,Low,Normal service and regular re-scoring
+772339383,0,0.0017429871,0,Low,Normal service and regular re-scoring
+719804208,0,0.0017249426,0,Low,Normal service and regular re-scoring
+767058183,0,0.0017188019,0,Low,Normal service and regular re-scoring
+716249508,0,0.001716703,0,Low,Normal service and regular re-scoring
+714217908,0,0.0017082162,0,Low,Normal service and regular re-scoring
+714030183,0,0.0017054375,0,Low,Normal service and regular re-scoring
+809425533,0,0.001688334,0,Low,Normal service and regular re-scoring
+709990983,0,0.0016859223,0,Low,Normal service and regular re-scoring
+718596858,0,0.0016620306,0,Low,Normal service and regular re-scoring
+710529708,0,0.0016590023,0,Low,Normal service and regular re-scoring
+713094483,0,0.0016472513,0,Low,Normal service and regular re-scoring
+805282908,0,0.0016392509,0,Low,Normal service and regular re-scoring
+779773533,0,0.0016381682,0,Low,Normal service and regular re-scoring
+713905608,0,0.0016366342,0,Low,Normal service and regular re-scoring
+787578183,0,0.001636074,0,Low,Normal service and regular re-scoring
+717626508,0,0.0016315294,0,Low,Normal service and regular re-scoring
+712112733,0,0.0016219213,0,Low,Normal service and regular re-scoring
+720252858,0,0.001620988,0,Low,Normal service and regular re-scoring
+716682258,0,0.0016198587,0,Low,Normal service and regular re-scoring
+720449208,0,0.0016090508,0,Low,Normal service and regular re-scoring
+794485158,0,0.0016007281,0,Low,Normal service and regular re-scoring
+779895108,0,0.001591154,0,Low,Normal service and regular re-scoring
+714618333,0,0.0015893604,0,Low,Normal service and regular re-scoring
+794293908,0,0.0015867664,0,Low,Normal service and regular re-scoring
+712091433,0,0.0015861902,0,Low,Normal service and regular re-scoring
+720384633,0,0.0015658322,0,Low,Normal service and regular re-scoring
+718490658,0,0.001552807,0,Low,Normal service and regular re-scoring
+779916408,0,0.0015525698,0,Low,Normal service and regular re-scoring
+712340733,0,0.0015474675,0,Low,Normal service and regular re-scoring
+780374133,0,0.0015371604,0,Low,Normal service and regular re-scoring
+718373658,0,0.0015227327,0,Low,Normal service and regular re-scoring
+715442958,0,0.0015193124,0,Low,Normal service and regular re-scoring
+719385558,0,0.0015114214,0,Low,Normal service and regular re-scoring
+780653208,0,0.0014977354,0,Low,Normal service and regular re-scoring
+712988958,0,0.001480685,0,Low,Normal service and regular re-scoring
+790048158,0,0.0014797898,0,Low,Normal service and regular re-scoring
+714754533,0,0.0014794708,0,Low,Normal service and regular re-scoring
+744483633,0,0.0014727433,0,Low,Normal service and regular re-scoring
+712549758,0,0.0014704361,0,Low,Normal service and regular re-scoring
+782548758,0,0.0014591869,0,Low,Normal service and regular re-scoring
+713236458,0,0.0014494185,0,Low,Normal service and regular re-scoring
+778933983,0,0.0014489982,0,Low,Normal service and regular re-scoring
+713352183,0,0.0014467672,0,Low,Normal service and regular re-scoring
+714005508,0,0.0014448115,0,Low,Normal service and regular re-scoring
+803335008,0,0.0014436357,0,Low,Normal service and regular re-scoring
+821168733,0,0.0014328231,0,Low,Normal service and regular re-scoring
+710207208,0,0.0014210085,0,Low,Normal service and regular re-scoring
+714840858,0,0.0013997229,0,Low,Normal service and regular re-scoring
+792524358,0,0.0013885014,0,Low,Normal service and regular re-scoring
+716610558,0,0.001385286,0,Low,Normal service and regular re-scoring
+720837708,0,0.0013672288,0,Low,Normal service and regular re-scoring
+720443358,0,0.0013659474,0,Low,Normal service and regular re-scoring
+712071708,0,0.0013577938,0,Low,Normal service and regular re-scoring
+718011783,0,0.0013317568,0,Low,Normal service and regular re-scoring
+788038383,0,0.001329971,0,Low,Normal service and regular re-scoring
+778420383,0,0.0013291237,0,Low,Normal service and regular re-scoring
+708560733,0,0.0013191409,0,Low,Normal service and regular re-scoring
+809825358,0,0.001315899,0,Low,Normal service and regular re-scoring
+709367433,0,0.0013143321,0,Low,Normal service and regular re-scoring
+710636208,0,0.0013041352,0,Low,Normal service and regular re-scoring
+718320933,0,0.0012981854,0,Low,Normal service and regular re-scoring
+708997833,0,0.0012942184,0,Low,Normal service and regular re-scoring
+712128258,0,0.0012760911,0,Low,Normal service and regular re-scoring
+713356833,0,0.0012739907,0,Low,Normal service and regular re-scoring
+711478233,0,0.0012726658,0,Low,Normal service and regular re-scoring
+719026383,0,0.0012538717,0,Low,Normal service and regular re-scoring
+717658758,0,0.0012504709,0,Low,Normal service and regular re-scoring
+718576908,0,0.0012497219,0,Low,Normal service and regular re-scoring
+717482658,0,0.0012346333,0,Low,Normal service and regular re-scoring
+810856833,0,0.001230867,0,Low,Normal service and regular re-scoring
+797998158,0,0.0012285899,0,Low,Normal service and regular re-scoring
+771952683,0,0.0012190192,0,Low,Normal service and regular re-scoring
+756736008,0,0.0012154758,0,Low,Normal service and regular re-scoring
+710229333,0,0.0012063852,0,Low,Normal service and regular re-scoring
+711658758,0,0.0011993713,0,Low,Normal service and regular re-scoring
+827683383,0,0.0011903243,0,Low,Normal service and regular re-scoring
+721232058,0,0.0011662873,0,Low,Normal service and regular re-scoring
+720776508,0,0.0011546639,0,Low,Normal service and regular re-scoring
+710251608,0,0.0011544379,0,Low,Normal service and regular re-scoring
+787581858,0,0.0011417854,0,Low,Normal service and regular re-scoring
+714296358,0,0.0011413151,0,Low,Normal service and regular re-scoring
+709120008,0,0.0011393494,0,Low,Normal service and regular re-scoring
+794530608,0,0.0011315822,0,Low,Normal service and regular re-scoring
+711657783,0,0.0011313446,0,Low,Normal service and regular re-scoring
+771058908,0,0.0011310246,0,Low,Normal service and regular re-scoring
+720254883,0,0.0011309168,0,Low,Normal service and regular re-scoring
+807161508,0,0.0011200022,0,Low,Normal service and regular re-scoring
+816843933,0,0.0011187221,0,Low,Normal service and regular re-scoring
+713008308,0,0.0011186694,0,Low,Normal service and regular re-scoring
+788979258,0,0.0011185937,0,Low,Normal service and regular re-scoring
+721183983,0,0.0011127674,0,Low,Normal service and regular re-scoring
+779656908,0,0.0011095718,0,Low,Normal service and regular re-scoring
+718828083,0,0.001108547,0,Low,Normal service and regular re-scoring
+712214283,0,0.0011019774,0,Low,Normal service and regular re-scoring
+719359458,0,0.001085617,0,Low,Normal service and regular re-scoring
+717991533,0,0.0010790161,0,Low,Normal service and regular re-scoring
+715942683,0,0.0010770146,0,Low,Normal service and regular re-scoring
+718893333,0,0.0010731432,0,Low,Normal service and regular re-scoring
+771823308,0,0.001070665,0,Low,Normal service and regular re-scoring
+710363433,0,0.0010637688,0,Low,Normal service and regular re-scoring
+789625383,0,0.0010635281,0,Low,Normal service and regular re-scoring
+715153158,0,0.001056853,0,Low,Normal service and regular re-scoring
+720729108,0,0.0010562455,0,Low,Normal service and regular re-scoring
+789101883,0,0.0010509302,0,Low,Normal service and regular re-scoring
+717609633,0,0.0010469547,0,Low,Normal service and regular re-scoring
+720897783,0,0.0010428464,0,Low,Normal service and regular re-scoring
+790108908,0,0.0010380137,0,Low,Normal service and regular re-scoring
+714811533,0,0.0010363632,0,Low,Normal service and regular re-scoring
+714781908,0,0.0010169811,0,Low,Normal service and regular re-scoring
+790082508,0,0.0010155849,0,Low,Normal service and regular re-scoring
+714900408,0,0.0010155675,0,Low,Normal service and regular re-scoring
+827360883,0,0.0010126276,0,Low,Normal service and regular re-scoring
+713639958,0,0.0010101253,0,Low,Normal service and regular re-scoring
+711278283,0,0.0010092696,0,Low,Normal service and regular re-scoring
+772565883,0,0.0010050954,0,Low,Normal service and regular re-scoring
+717403158,0,0.000999198,0,Low,Normal service and regular re-scoring
+720040158,0,0.0009839578,0,Low,Normal service and regular re-scoring
+788990508,0,0.0009805817,0,Low,Normal service and regular re-scoring
+815826708,0,0.000973695,0,Low,Normal service and regular re-scoring
+716768808,0,0.0009693136,0,Low,Normal service and regular re-scoring
+817908783,0,0.0009676182,0,Low,Normal service and regular re-scoring
+749067633,0,0.0009665162,0,Low,Normal service and regular re-scoring
+720046458,0,0.00096400833,0,Low,Normal service and regular re-scoring
+717843783,0,0.00096028746,0,Low,Normal service and regular re-scoring
+737925558,0,0.000945292,0,Low,Normal service and regular re-scoring
+801786483,0,0.00094273995,0,Low,Normal service and regular re-scoring
+716870583,0,0.00093532744,0,Low,Normal service and regular re-scoring
+716604633,0,0.0009329093,0,Low,Normal service and regular re-scoring
+709984083,0,0.00091384276,0,Low,Normal service and regular re-scoring
+785515533,0,0.00089463184,0,Low,Normal service and regular re-scoring
+715680933,0,0.0008811531,0,Low,Normal service and regular re-scoring
+778853358,0,0.0008803621,0,Low,Normal service and regular re-scoring
+770746908,0,0.00087845704,0,Low,Normal service and regular re-scoring
+715098333,0,0.00086909113,0,Low,Normal service and regular re-scoring
+783361533,0,0.0008629271,0,Low,Normal service and regular re-scoring
+771852483,0,0.0008566178,0,Low,Normal service and regular re-scoring
+714247458,0,0.00085546315,0,Low,Normal service and regular re-scoring
+710273658,0,0.00085292786,0,Low,Normal service and regular re-scoring
+713257083,0,0.00084507343,0,Low,Normal service and regular re-scoring
+811970808,0,0.00083916803,0,Low,Normal service and regular re-scoring
+787623858,0,0.0008280649,0,Low,Normal service and regular re-scoring
+718870158,0,0.0008279994,0,Low,Normal service and regular re-scoring
+712507758,0,0.0008266679,0,Low,Normal service and regular re-scoring
+710849208,0,0.00082505425,0,Low,Normal service and regular re-scoring
+717109983,0,0.0008244008,0,Low,Normal service and regular re-scoring
+709679658,0,0.0008227763,0,Low,Normal service and regular re-scoring
+716438433,0,0.00082263915,0,Low,Normal service and regular re-scoring
+711370458,0,0.00082044833,0,Low,Normal service and regular re-scoring
+713879283,0,0.00081034104,0,Low,Normal service and regular re-scoring
+716430933,0,0.00080758444,0,Low,Normal service and regular re-scoring
+766273533,0,0.0008038542,0,Low,Normal service and regular re-scoring
+767269908,0,0.00080199575,0,Low,Normal service and regular re-scoring
+736145283,0,0.0007996835,0,Low,Normal service and regular re-scoring
+788687133,0,0.00078738265,0,Low,Normal service and regular re-scoring
+713172408,0,0.00078125513,0,Low,Normal service and regular re-scoring
+719170683,0,0.0007767647,0,Low,Normal service and regular re-scoring
+709272333,0,0.0007738744,0,Low,Normal service and regular re-scoring
+711146358,0,0.00077268406,0,Low,Normal service and regular re-scoring
+719490108,0,0.0007681776,0,Low,Normal service and regular re-scoring
+717085983,0,0.00076395524,0,Low,Normal service and regular re-scoring
+712238958,0,0.0007618803,0,Low,Normal service and regular re-scoring
+710464683,0,0.0007615606,0,Low,Normal service and regular re-scoring
+709009833,0,0.00075705955,0,Low,Normal service and regular re-scoring
+720924633,0,0.0007546042,0,Low,Normal service and regular re-scoring
+708361833,0,0.0007481802,0,Low,Normal service and regular re-scoring
+720712533,0,0.0007442651,0,Low,Normal service and regular re-scoring
+757527033,0,0.0007435905,0,Low,Normal service and regular re-scoring
+779198133,0,0.0007346369,0,Low,Normal service and regular re-scoring
+779803008,0,0.0007326388,0,Low,Normal service and regular re-scoring
+714933783,0,0.00073173206,0,Low,Normal service and regular re-scoring
+719413383,0,0.00072900957,0,Low,Normal service and regular re-scoring
+717271983,0,0.00072846963,0,Low,Normal service and regular re-scoring
+797743233,0,0.0007276904,0,Low,Normal service and regular re-scoring
+719282433,0,0.00071875786,0,Low,Normal service and regular re-scoring
+708272808,0,0.00071355014,0,Low,Normal service and regular re-scoring
+715369008,0,0.00071137305,0,Low,Normal service and regular re-scoring
+783121008,0,0.0007094398,0,Low,Normal service and regular re-scoring
+709487058,0,0.00070804066,0,Low,Normal service and regular re-scoring
+720244983,0,0.0007060142,0,Low,Normal service and regular re-scoring
+771201408,0,0.00070203654,0,Low,Normal service and regular re-scoring
+719944458,0,0.00069478835,0,Low,Normal service and regular re-scoring
+720707283,0,0.00069301116,0,Low,Normal service and regular re-scoring
+778425408,0,0.00069295295,0,Low,Normal service and regular re-scoring
+709443633,0,0.0006893152,0,Low,Normal service and regular re-scoring
+711320508,0,0.0006740042,0,Low,Normal service and regular re-scoring
+794191008,0,0.0006701758,0,Low,Normal service and regular re-scoring
+809068983,0,0.0006682847,0,Low,Normal service and regular re-scoring
+720608658,0,0.0006609323,0,Low,Normal service and regular re-scoring
+718301508,0,0.0006555945,0,Low,Normal service and regular re-scoring
+817035108,0,0.0006555898,0,Low,Normal service and regular re-scoring
+718927533,0,0.00065384456,0,Low,Normal service and regular re-scoring
+789363408,0,0.0006518346,0,Low,Normal service and regular re-scoring
+779883933,0,0.0006507337,0,Low,Normal service and regular re-scoring
+719671383,0,0.00065056846,0,Low,Normal service and regular re-scoring
+719513733,0,0.0006392767,0,Low,Normal service and regular re-scoring
+719291283,0,0.0006367784,0,Low,Normal service and regular re-scoring
+720494058,0,0.0006330521,0,Low,Normal service and regular re-scoring
+710297133,0,0.00062784087,0,Low,Normal service and regular re-scoring
+798546408,0,0.0006266972,0,Low,Normal service and regular re-scoring
+713339283,0,0.00062571093,0,Low,Normal service and regular re-scoring
+787669233,0,0.00062502944,0,Low,Normal service and regular re-scoring
+716988633,0,0.0006150479,0,Low,Normal service and regular re-scoring
+826068183,0,0.00061151746,0,Low,Normal service and regular re-scoring
+709530408,0,0.0005957573,0,Low,Normal service and regular re-scoring
+789196158,0,0.0005945275,0,Low,Normal service and regular re-scoring
+710822808,0,0.0005944009,0,Low,Normal service and regular re-scoring
+717787533,0,0.0005842589,0,Low,Normal service and regular re-scoring
+715941633,0,0.00058129797,0,Low,Normal service and regular re-scoring
+713061558,0,0.00057991757,0,Low,Normal service and regular re-scoring
+708573933,0,0.00057785294,0,Low,Normal service and regular re-scoring
+708754833,0,0.0005722981,0,Low,Normal service and regular re-scoring
+715007583,0,0.0005721432,0,Low,Normal service and regular re-scoring
+709212183,0,0.00057146244,0,Low,Normal service and regular re-scoring
+713105508,0,0.0005687236,0,Low,Normal service and regular re-scoring
+819977058,0,0.00056783046,0,Low,Normal service and regular re-scoring
+711480108,0,0.00056481897,0,Low,Normal service and regular re-scoring
+794664183,0,0.00056401984,0,Low,Normal service and regular re-scoring
+711762408,0,0.0005632844,0,Low,Normal service and regular re-scoring
+809296308,0,0.0005619038,0,Low,Normal service and regular re-scoring
+715545933,0,0.0005518266,0,Low,Normal service and regular re-scoring
+710856558,0,0.0005500603,0,Low,Normal service and regular re-scoring
+718540308,0,0.0005496974,0,Low,Normal service and regular re-scoring
+770647233,0,0.0005483985,0,Low,Normal service and regular re-scoring
+708451233,0,0.0005466257,0,Low,Normal service and regular re-scoring
+719719158,0,0.00054601906,0,Low,Normal service and regular re-scoring
+714418158,0,0.0005421658,0,Low,Normal service and regular re-scoring
+720621408,0,0.00053892867,0,Low,Normal service and regular re-scoring
+716574033,0,0.0005388996,0,Low,Normal service and regular re-scoring
+709008708,0,0.0005354114,0,Low,Normal service and regular re-scoring
+712374708,0,0.00053483073,0,Low,Normal service and regular re-scoring
+721210158,0,0.00053377985,0,Low,Normal service and regular re-scoring
+712801758,0,0.00053194375,0,Low,Normal service and regular re-scoring
+712557708,0,0.0005316606,0,Low,Normal service and regular re-scoring
+721282908,0,0.0005312002,0,Low,Normal service and regular re-scoring
+718528008,0,0.00052573666,0,Low,Normal service and regular re-scoring
+808705758,0,0.0005248507,0,Low,Normal service and regular re-scoring
+712965183,0,0.00052372727,0,Low,Normal service and regular re-scoring
+713850783,0,0.0005233138,0,Low,Normal service and regular re-scoring
+715215108,0,0.00052330707,0,Low,Normal service and regular re-scoring
+709288383,0,0.0005216552,0,Low,Normal service and regular re-scoring
+826079508,0,0.00051656197,0,Low,Normal service and regular re-scoring
+817188408,0,0.0005145709,0,Low,Normal service and regular re-scoring
+715746633,0,0.0005122874,0,Low,Normal service and regular re-scoring
+813213558,0,0.00050999946,0,Low,Normal service and regular re-scoring
+711017433,0,0.0005097983,0,Low,Normal service and regular re-scoring
+714228558,0,0.0005089738,0,Low,Normal service and regular re-scoring
+761544333,0,0.000508196,0,Low,Normal service and regular re-scoring
+772539558,0,0.0005005863,0,Low,Normal service and regular re-scoring
+713808633,0,0.0004997484,0,Low,Normal service and regular re-scoring
+712820208,0,0.00049553666,0,Low,Normal service and regular re-scoring
+739317558,0,0.000495272,0,Low,Normal service and regular re-scoring
+778679883,0,0.0004940734,0,Low,Normal service and regular re-scoring
+710005683,0,0.00049293076,0,Low,Normal service and regular re-scoring
+710401458,0,0.00049012544,0,Low,Normal service and regular re-scoring
+708722583,0,0.00048363002,0,Low,Normal service and regular re-scoring
+779296908,0,0.0004828776,0,Low,Normal service and regular re-scoring
+710697408,0,0.00048228833,0,Low,Normal service and regular re-scoring
+788782008,0,0.0004792369,0,Low,Normal service and regular re-scoring
+721506708,0,0.00047790623,0,Low,Normal service and regular re-scoring
+712411908,0,0.00047508246,0,Low,Normal service and regular re-scoring
+783554958,0,0.00047478845,0,Low,Normal service and regular re-scoring
+712644483,0,0.00047409785,0,Low,Normal service and regular re-scoring
+816091608,0,0.00047058612,0,Low,Normal service and regular re-scoring
+717500133,0,0.00046931594,0,Low,Normal service and regular re-scoring
+717895833,0,0.00046712605,0,Low,Normal service and regular re-scoring
+721513833,0,0.00046478864,0,Low,Normal service and regular re-scoring
+712805658,0,0.00046437967,0,Low,Normal service and regular re-scoring
+787659483,0,0.00046129044,0,Low,Normal service and regular re-scoring
+709816158,0,0.0004604889,0,Low,Normal service and regular re-scoring
+716285358,0,0.00045856528,0,Low,Normal service and regular re-scoring
+789362058,0,0.00045780354,0,Low,Normal service and regular re-scoring
+716516208,0,0.00045522174,0,Low,Normal service and regular re-scoring
+754886958,0,0.00045425576,0,Low,Normal service and regular re-scoring
+713976258,0,0.00045370724,0,Low,Normal service and regular re-scoring
+789466008,0,0.00045263505,0,Low,Normal service and regular re-scoring
+717076458,0,0.00044596556,0,Low,Normal service and regular re-scoring
+708123033,0,0.0004440357,0,Low,Normal service and regular re-scoring
+720198183,0,0.00044389328,0,Low,Normal service and regular re-scoring
+708271833,0,0.000441687,0,Low,Normal service and regular re-scoring
+709410033,0,0.0004390491,0,Low,Normal service and regular re-scoring
+712141683,0,0.00043782726,0,Low,Normal service and regular re-scoring
+817142433,0,0.00043673094,0,Low,Normal service and regular re-scoring
+712291308,0,0.00043598184,0,Low,Normal service and regular re-scoring
+807523008,0,0.00043559755,0,Low,Normal service and regular re-scoring
+789791808,0,0.00043354655,0,Low,Normal service and regular re-scoring
+719628033,0,0.00043280263,0,Low,Normal service and regular re-scoring
+719206308,0,0.00043261188,0,Low,Normal service and regular re-scoring
+779521533,0,0.0004291876,0,Low,Normal service and regular re-scoring
+721305408,0,0.00042907265,0,Low,Normal service and regular re-scoring
+717464958,0,0.0004241932,0,Low,Normal service and regular re-scoring
+712104333,0,0.00042068367,0,Low,Normal service and regular re-scoring
+767114958,0,0.00041849096,0,Low,Normal service and regular re-scoring
+712835433,0,0.00041724037,0,Low,Normal service and regular re-scoring
+720714933,0,0.00041591897,0,Low,Normal service and regular re-scoring
+789151983,0,0.00041516058,0,Low,Normal service and regular re-scoring
+715694433,0,0.00040975318,0,Low,Normal service and regular re-scoring
+710637183,0,0.00040966665,0,Low,Normal service and regular re-scoring
+789804933,0,0.00040942949,0,Low,Normal service and regular re-scoring
+716931183,0,0.00040930734,0,Low,Normal service and regular re-scoring
+780602733,0,0.00040749833,0,Low,Normal service and regular re-scoring
+719484408,0,0.00040697638,0,Low,Normal service and regular re-scoring
+718979733,0,0.00040464348,0,Low,Normal service and regular re-scoring
+780064983,0,0.00040454336,0,Low,Normal service and regular re-scoring
+779598183,0,0.00040371876,0,Low,Normal service and regular re-scoring
+789827208,0,0.000403139,0,Low,Normal service and regular re-scoring
+771886233,0,0.00040038352,0,Low,Normal service and regular re-scoring
+787563858,0,0.00039633954,0,Low,Normal service and regular re-scoring
+788741733,0,0.00039592586,0,Low,Normal service and regular re-scoring
+712867983,0,0.00039412698,0,Low,Normal service and regular re-scoring
+826414083,0,0.00039198704,0,Low,Normal service and regular re-scoring
+716319258,0,0.00039093132,0,Low,Normal service and regular re-scoring
+719848008,0,0.0003908309,0,Low,Normal service and regular re-scoring
+711371208,0,0.00039033382,0,Low,Normal service and regular re-scoring
+789435783,0,0.00038993344,0,Low,Normal service and regular re-scoring
+713363583,0,0.0003897036,0,Low,Normal service and regular re-scoring
+711781233,0,0.00038899598,0,Low,Normal service and regular re-scoring
+820353558,0,0.00038885878,0,Low,Normal service and regular re-scoring
+780349833,0,0.00038650402,0,Low,Normal service and regular re-scoring
+719813058,0,0.00038570768,0,Low,Normal service and regular re-scoring
+780497958,0,0.00038456364,0,Low,Normal service and regular re-scoring
+720034983,0,0.0003833985,0,Low,Normal service and regular re-scoring
+709965858,0,0.00038132828,0,Low,Normal service and regular re-scoring
+717241233,0,0.00037693803,0,Low,Normal service and regular re-scoring
+720840108,0,0.00037663718,0,Low,Normal service and regular re-scoring
+720683958,0,0.00037531744,0,Low,Normal service and regular re-scoring
+716851908,0,0.00037485297,0,Low,Normal service and regular re-scoring
+789582483,0,0.0003672018,0,Low,Normal service and regular re-scoring
+715029333,0,0.00036616152,0,Low,Normal service and regular re-scoring
+714091983,0,0.00036283472,0,Low,Normal service and regular re-scoring
+714835833,0,0.000362607,0,Low,Normal service and regular re-scoring
+818993508,0,0.00036195407,0,Low,Normal service and regular re-scoring
+720292983,0,0.00036126253,0,Low,Normal service and regular re-scoring
+773146383,0,0.00036081183,0,Low,Normal service and regular re-scoring
+710736558,0,0.00036013915,0,Low,Normal service and regular re-scoring
+780200208,0,0.0003583584,0,Low,Normal service and regular re-scoring
+709678608,0,0.00035519607,0,Low,Normal service and regular re-scoring
+713401758,0,0.00035148082,0,Low,Normal service and regular re-scoring
+708826158,0,0.00035143577,0,Low,Normal service and regular re-scoring
+788386908,0,0.00035093926,0,Low,Normal service and regular re-scoring
+719729433,0,0.0003505923,0,Low,Normal service and regular re-scoring
+719125158,0,0.0003415053,0,Low,Normal service and regular re-scoring
+718205283,0,0.00034119352,0,Low,Normal service and regular re-scoring
+713533983,0,0.00033784492,0,Low,Normal service and regular re-scoring
+711379083,0,0.00033585023,0,Low,Normal service and regular re-scoring
+714652383,0,0.00033258146,0,Low,Normal service and regular re-scoring
+713188383,0,0.00033235893,0,Low,Normal service and regular re-scoring
+811721133,0,0.0003263247,0,Low,Normal service and regular re-scoring
+715174158,0,0.0003250526,0,Low,Normal service and regular re-scoring
+771488583,0,0.0003248289,0,Low,Normal service and regular re-scoring
+718994583,0,0.00032149692,0,Low,Normal service and regular re-scoring
+815812683,0,0.00032048492,0,Low,Normal service and regular re-scoring
+708974283,0,0.00032022866,0,Low,Normal service and regular re-scoring
+712288158,0,0.0003184747,0,Low,Normal service and regular re-scoring
+712948383,0,0.0003167007,0,Low,Normal service and regular re-scoring
+817970208,0,0.00031593954,0,Low,Normal service and regular re-scoring
+717478983,0,0.00031502938,0,Low,Normal service and regular re-scoring
+713876958,0,0.00031346848,0,Low,Normal service and regular re-scoring
+786087633,0,0.0003112876,0,Low,Normal service and regular re-scoring
+778430733,0,0.00031087623,0,Low,Normal service and regular re-scoring
+711720408,0,0.0003103521,0,Low,Normal service and regular re-scoring
+820848408,0,0.00030984567,0,Low,Normal service and regular re-scoring
+815484783,0,0.00030798788,0,Low,Normal service and regular re-scoring
+709701558,0,0.00030780002,0,Low,Normal service and regular re-scoring
+711272058,0,0.0003077733,0,Low,Normal service and regular re-scoring
+719022558,0,0.00030748118,0,Low,Normal service and regular re-scoring
+789526458,0,0.00030710912,0,Low,Normal service and regular re-scoring
+717207408,0,0.0003068384,0,Low,Normal service and regular re-scoring
+712256358,0,0.0003066258,0,Low,Normal service and regular re-scoring
+768728508,0,0.00030423136,0,Low,Normal service and regular re-scoring
+713181558,0,0.0003042122,0,Low,Normal service and regular re-scoring
+788808633,0,0.00030270577,0,Low,Normal service and regular re-scoring
+811467708,0,0.00030227232,0,Low,Normal service and regular re-scoring
+788896983,0,0.0003019592,0,Low,Normal service and regular re-scoring
+718692258,0,0.00030177357,0,Low,Normal service and regular re-scoring
+719294433,0,0.00029926977,0,Low,Normal service and regular re-scoring
+827408058,0,0.00029830297,0,Low,Normal service and regular re-scoring
+710106933,0,0.00029533586,0,Low,Normal service and regular re-scoring
+718357458,0,0.00029422605,0,Low,Normal service and regular re-scoring
+719661558,0,0.0002941565,0,Low,Normal service and regular re-scoring
+717211608,0,0.00029363166,0,Low,Normal service and regular re-scoring
+771584658,0,0.0002926348,0,Low,Normal service and regular re-scoring
+780657708,0,0.0002923395,0,Low,Normal service and regular re-scoring
+778486008,0,0.0002914862,0,Low,Normal service and regular re-scoring
+712521783,0,0.00028924606,0,Low,Normal service and regular re-scoring
+712025958,0,0.00028705216,0,Low,Normal service and regular re-scoring
+719334408,0,0.00028680157,0,Low,Normal service and regular re-scoring
+804437658,0,0.00028668402,0,Low,Normal service and regular re-scoring
+717180633,0,0.0002863939,0,Low,Normal service and regular re-scoring
+808279158,0,0.0002855381,0,Low,Normal service and regular re-scoring
+721398858,0,0.0002850648,0,Low,Normal service and regular re-scoring
+720585183,0,0.00028436093,0,Low,Normal service and regular re-scoring
+709453833,0,0.00028386875,0,Low,Normal service and regular re-scoring
+709473708,0,0.00028355388,0,Low,Normal service and regular re-scoring
+793597833,0,0.00028315137,0,Low,Normal service and regular re-scoring
+708254733,0,0.00028253437,0,Low,Normal service and regular re-scoring
+809292483,0,0.0002811028,0,Low,Normal service and regular re-scoring
+711305208,0,0.00028023394,0,Low,Normal service and regular re-scoring
+753233733,0,0.00027927643,0,Low,Normal service and regular re-scoring
+720286908,0,0.00027754946,0,Low,Normal service and regular re-scoring
+780203883,0,0.00027729743,0,Low,Normal service and regular re-scoring
+708908883,0,0.0002760855,0,Low,Normal service and regular re-scoring
+716981358,0,0.00027571936,0,Low,Normal service and regular re-scoring
+718328283,0,0.00027562314,0,Low,Normal service and regular re-scoring
+714831033,0,0.00027529066,0,Low,Normal service and regular re-scoring
+713916708,0,0.00027397205,0,Low,Normal service and regular re-scoring
+709937583,0,0.00027396737,0,Low,Normal service and regular re-scoring
+718777008,0,0.00027182553,0,Low,Normal service and regular re-scoring
+708890133,0,0.000270724,0,Low,Normal service and regular re-scoring
+824789283,0,0.00026851817,0,Low,Normal service and regular re-scoring
+756598833,0,0.0002675147,0,Low,Normal service and regular re-scoring
+710702733,0,0.0002668221,0,Low,Normal service and regular re-scoring
+717260058,0,0.00026674097,0,Low,Normal service and regular re-scoring
+711942783,0,0.00026407314,0,Low,Normal service and regular re-scoring
+718282983,0,0.00026400038,0,Low,Normal service and regular re-scoring
+767687208,0,0.00026344042,0,Low,Normal service and regular re-scoring
+779661033,0,0.00026169035,0,Low,Normal service and regular re-scoring
+709822008,0,0.0002605819,0,Low,Normal service and regular re-scoring
+712475733,0,0.000260346,0,Low,Normal service and regular re-scoring
+714426783,0,0.00025965017,0,Low,Normal service and regular re-scoring
+716635758,0,0.00025807283,0,Low,Normal service and regular re-scoring
+713971608,0,0.00025777775,0,Low,Normal service and regular re-scoring
+711831558,0,0.00025731046,0,Low,Normal service and regular re-scoring
+716102583,0,0.00025680094,0,Low,Normal service and regular re-scoring
+803963808,0,0.0002567138,0,Low,Normal service and regular re-scoring
+719722308,0,0.00025651415,0,Low,Normal service and regular re-scoring
+799486158,0,0.00025650972,0,Low,Normal service and regular re-scoring
+713249883,0,0.00025569444,0,Low,Normal service and regular re-scoring
+714759708,0,0.00025557258,0,Low,Normal service and regular re-scoring
+826065258,0,0.0002555704,0,Low,Normal service and regular re-scoring
+717389433,0,0.00025448567,0,Low,Normal service and regular re-scoring
+708390633,0,0.00025328965,0,Low,Normal service and regular re-scoring
+718038483,0,0.00025046195,0,Low,Normal service and regular re-scoring
+718399233,0,0.00025042993,0,Low,Normal service and regular re-scoring
+720689583,0,0.0002503817,0,Low,Normal service and regular re-scoring
+778180158,0,0.0002485434,0,Low,Normal service and regular re-scoring
+708129933,0,0.0002475787,0,Low,Normal service and regular re-scoring
+711670308,0,0.00024737342,0,Low,Normal service and regular re-scoring
+718146258,0,0.0002455417,0,Low,Normal service and regular re-scoring
+708971583,0,0.00024329967,0,Low,Normal service and regular re-scoring
+712390683,0,0.00024298854,0,Low,Normal service and regular re-scoring
+788826408,0,0.00024232709,0,Low,Normal service and regular re-scoring
+788957358,0,0.0002408738,0,Low,Normal service and regular re-scoring
+720521808,0,0.00024040346,0,Low,Normal service and regular re-scoring
+771051783,0,0.0002396295,0,Low,Normal service and regular re-scoring
+711676008,0,0.00023945823,0,Low,Normal service and regular re-scoring
+708147108,0,0.00023890863,0,Low,Normal service and regular re-scoring
+804601833,0,0.00023885374,0,Low,Normal service and regular re-scoring
+771682533,0,0.00023730697,0,Low,Normal service and regular re-scoring
+715629783,0,0.00023650465,0,Low,Normal service and regular re-scoring
+810545733,0,0.00023503159,0,Low,Normal service and regular re-scoring
+779942808,0,0.00023493952,0,Low,Normal service and regular re-scoring
+716878533,0,0.00023484143,0,Low,Normal service and regular re-scoring
+784868958,0,0.00023219084,0,Low,Normal service and regular re-scoring
+827114058,0,0.00023143031,0,Low,Normal service and regular re-scoring
+717446208,0,0.00022987089,0,Low,Normal service and regular re-scoring
+720264783,0,0.00022924186,0,Low,Normal service and regular re-scoring
+810220833,0,0.00022924079,0,Low,Normal service and regular re-scoring
+799723908,0,0.00022786399,0,Low,Normal service and regular re-scoring
+756639708,0,0.00022771131,0,Low,Normal service and regular re-scoring
+779037408,0,0.00022744139,0,Low,Normal service and regular re-scoring
+720980958,0,0.00022740928,0,Low,Normal service and regular re-scoring
+743912958,0,0.00022734208,0,Low,Normal service and regular re-scoring
+720033033,0,0.00022716592,0,Low,Normal service and regular re-scoring
+720662508,0,0.00022705484,0,Low,Normal service and regular re-scoring
+720992883,0,0.00022675868,0,Low,Normal service and regular re-scoring
+709040508,0,0.00022617738,0,Low,Normal service and regular re-scoring
+772248408,0,0.00022612025,0,Low,Normal service and regular re-scoring
+710986758,0,0.00022219212,0,Low,Normal service and regular re-scoring
+778921908,0,0.00022179037,0,Low,Normal service and regular re-scoring
+710927733,0,0.00022143834,0,Low,Normal service and regular re-scoring
+711594858,0,0.00022120622,0,Low,Normal service and regular re-scoring
+717724233,0,0.00022027215,0,Low,Normal service and regular re-scoring
+711577458,0,0.00021947092,0,Low,Normal service and regular re-scoring
+719531133,0,0.00021850648,0,Low,Normal service and regular re-scoring
+717683583,0,0.00021844191,0,Low,Normal service and regular re-scoring
+713843283,0,0.00021687134,0,Low,Normal service and regular re-scoring
+712545183,0,0.00021596094,0,Low,Normal service and regular re-scoring
+710904708,0,0.00021577507,0,Low,Normal service and regular re-scoring
+711388458,0,0.0002154402,0,Low,Normal service and regular re-scoring
+713809833,0,0.0002146289,0,Low,Normal service and regular re-scoring
+819690933,0,0.00021311421,0,Low,Normal service and regular re-scoring
+717656433,0,0.00021269439,0,Low,Normal service and regular re-scoring
+719445633,0,0.00021133655,0,Low,Normal service and regular re-scoring
+711728208,0,0.00020939017,0,Low,Normal service and regular re-scoring
+715915458,0,0.0002093307,0,Low,Normal service and regular re-scoring
+809320908,0,0.00020727843,0,Low,Normal service and regular re-scoring
+708588408,0,0.00020529269,0,Low,Normal service and regular re-scoring
+714536208,0,0.0002044182,0,Low,Normal service and regular re-scoring
+772706283,0,0.00020390662,0,Low,Normal service and regular re-scoring
+769578108,0,0.00020230123,0,Low,Normal service and regular re-scoring
+787605558,0,0.00020000756,0,Low,Normal service and regular re-scoring
+708286683,0,0.00019888215,0,Low,Normal service and regular re-scoring
+720101658,0,0.00019809994,0,Low,Normal service and regular re-scoring
+720210483,0,0.00019767032,0,Low,Normal service and regular re-scoring
+708396033,0,0.00019739874,0,Low,Normal service and regular re-scoring
+789494133,0,0.00019730821,0,Low,Normal service and regular re-scoring
+771400608,0,0.0001971899,0,Low,Normal service and regular re-scoring
+710507733,0,0.00019689101,0,Low,Normal service and regular re-scoring
+778255083,0,0.0001958242,0,Low,Normal service and regular re-scoring
+793456983,0,0.00019485605,0,Low,Normal service and regular re-scoring
+713550483,0,0.0001939221,0,Low,Normal service and regular re-scoring
+717384183,0,0.0001925667,0,Low,Normal service and regular re-scoring
+708770883,0,0.0001907988,0,Low,Normal service and regular re-scoring
+711113958,0,0.00019026831,0,Low,Normal service and regular re-scoring
+718811058,0,0.00019025998,0,Low,Normal service and regular re-scoring
+769463433,0,0.00019025653,0,Low,Normal service and regular re-scoring
+817240833,0,0.00018792835,0,Low,Normal service and regular re-scoring
+717135333,0,0.00018765297,0,Low,Normal service and regular re-scoring
+713656308,0,0.00018650207,0,Low,Normal service and regular re-scoring
+789398733,0,0.0001855517,0,Low,Normal service and regular re-scoring
+713241033,0,0.00018555153,0,Low,Normal service and regular re-scoring
+778459833,0,0.00018171275,0,Low,Normal service and regular re-scoring
+789744033,0,0.00018133612,0,Low,Normal service and regular re-scoring
+718489608,0,0.00018090644,0,Low,Normal service and regular re-scoring
+712319958,0,0.00018063084,0,Low,Normal service and regular re-scoring
+708657033,0,0.00018051703,0,Low,Normal service and regular re-scoring
+809797158,0,0.00017986174,0,Low,Normal service and regular re-scoring
+787492908,0,0.0001798415,0,Low,Normal service and regular re-scoring
+718286658,0,0.0001797844,0,Low,Normal service and regular re-scoring
+784819758,0,0.00017948826,0,Low,Normal service and regular re-scoring
+712866933,0,0.0001781498,0,Low,Normal service and regular re-scoring
+803652633,0,0.00017659858,0,Low,Normal service and regular re-scoring
+709523508,0,0.00017433659,0,Low,Normal service and regular re-scoring
+789023508,0,0.00017399465,0,Low,Normal service and regular re-scoring
+715519983,0,0.00017207583,0,Low,Normal service and regular re-scoring
+805458933,0,0.00017135753,0,Low,Normal service and regular re-scoring
+815596608,0,0.00016944548,0,Low,Normal service and regular re-scoring
+714957108,0,0.00016904494,0,Low,Normal service and regular re-scoring
+807964908,0,0.00016888416,0,Low,Normal service and regular re-scoring
+718227033,0,0.00016845876,0,Low,Normal service and regular re-scoring
+708397008,0,0.00016811265,0,Low,Normal service and regular re-scoring
+720486408,0,0.00016770806,0,Low,Normal service and regular re-scoring
+789903708,0,0.0001673496,0,Low,Normal service and regular re-scoring
+769035933,0,0.00016728594,0,Low,Normal service and regular re-scoring
+712865583,0,0.00016723985,0,Low,Normal service and regular re-scoring
+765692658,0,0.00016699701,0,Low,Normal service and regular re-scoring
+720753183,0,0.00016685296,0,Low,Normal service and regular re-scoring
+817988433,0,0.00016664849,0,Low,Normal service and regular re-scoring
+718140783,0,0.00016655016,0,Low,Normal service and regular re-scoring
+778895883,0,0.00016620177,0,Low,Normal service and regular re-scoring
+720782658,0,0.00016615409,0,Low,Normal service and regular re-scoring
+716171358,0,0.00016531399,0,Low,Normal service and regular re-scoring
+795855258,0,0.00016422225,0,Low,Normal service and regular re-scoring
+710295858,0,0.00016326034,0,Low,Normal service and regular re-scoring
+779340183,0,0.00016275456,0,Low,Normal service and regular re-scoring
+789231858,0,0.00016235001,0,Low,Normal service and regular re-scoring
+709592808,0,0.00016228239,0,Low,Normal service and regular re-scoring
+817245183,0,0.00016123035,0,Low,Normal service and regular re-scoring
+711783483,0,0.00016094986,0,Low,Normal service and regular re-scoring
+771040758,0,0.00016077224,0,Low,Normal service and regular re-scoring
+717521508,0,0.00016048168,0,Low,Normal service and regular re-scoring
+713700258,0,0.0001592693,0,Low,Normal service and regular re-scoring
+714616308,0,0.00015801529,0,Low,Normal service and regular re-scoring
+757481283,0,0.00015718727,0,Low,Normal service and regular re-scoring
+713010483,0,0.00015712177,0,Low,Normal service and regular re-scoring
+753118533,0,0.00015707024,0,Low,Normal service and regular re-scoring
+710749458,0,0.00015671644,0,Low,Normal service and regular re-scoring
+717628608,0,0.00015588364,0,Low,Normal service and regular re-scoring
+789197508,0,0.00015579283,0,Low,Normal service and regular re-scoring
+720769533,0,0.00015570076,0,Low,Normal service and regular re-scoring
+715315008,0,0.0001555629,0,Low,Normal service and regular re-scoring
+819151083,0,0.000155389,0,Low,Normal service and regular re-scoring
+711521958,0,0.00015516025,0,Low,Normal service and regular re-scoring
+779241783,0,0.00015450784,0,Low,Normal service and regular re-scoring
+715880283,0,0.00015423862,0,Low,Normal service and regular re-scoring
+712177908,0,0.00015379685,0,Low,Normal service and regular re-scoring
+815015283,0,0.00015319487,0,Low,Normal service and regular re-scoring
+716311683,0,0.00015262594,0,Low,Normal service and regular re-scoring
+826168083,0,0.00015223133,0,Low,Normal service and regular re-scoring
+783910008,0,0.00015204231,0,Low,Normal service and regular re-scoring
+717073308,0,0.00015196491,0,Low,Normal service and regular re-scoring
+780942633,0,0.00015183672,0,Low,Normal service and regular re-scoring
+794496033,0,0.0001517778,0,Low,Normal service and regular re-scoring
+720064158,0,0.0001512861,0,Low,Normal service and regular re-scoring
+710342508,0,0.00015116959,0,Low,Normal service and regular re-scoring
+714427608,0,0.00015060374,0,Low,Normal service and regular re-scoring
+713343333,0,0.00015030031,0,Low,Normal service and regular re-scoring
+712019883,0,0.00014984641,0,Low,Normal service and regular re-scoring
+812488608,0,0.00014966662,0,Low,Normal service and regular re-scoring
+721171008,0,0.00014965121,0,Low,Normal service and regular re-scoring
+717359208,0,0.0001494624,0,Low,Normal service and regular re-scoring
+711164508,0,0.00014917977,0,Low,Normal service and regular re-scoring
+778984383,0,0.00014902849,0,Low,Normal service and regular re-scoring
+717050883,0,0.0001479359,0,Low,Normal service and regular re-scoring
+715710708,0,0.00014767742,0,Low,Normal service and regular re-scoring
+789539058,0,0.00014718427,0,Low,Normal service and regular re-scoring
+821837958,0,0.0001470855,0,Low,Normal service and regular re-scoring
+788771733,0,0.0001468911,0,Low,Normal service and regular re-scoring
+772036233,0,0.00014681353,0,Low,Normal service and regular re-scoring
+708670608,0,0.00014637921,0,Low,Normal service and regular re-scoring
+716948283,0,0.00014610172,0,Low,Normal service and regular re-scoring
+794831733,0,0.00014589902,0,Low,Normal service and regular re-scoring
+757594083,0,0.00014556927,0,Low,Normal service and regular re-scoring
+721374033,0,0.00014493229,0,Low,Normal service and regular re-scoring
+795573333,0,0.00014483131,0,Low,Normal service and regular re-scoring
+788327358,0,0.00014332135,0,Low,Normal service and regular re-scoring
+771069033,0,0.00014328555,0,Low,Normal service and regular re-scoring
+711589758,0,0.00014265966,0,Low,Normal service and regular re-scoring
+788770908,0,0.00014265151,0,Low,Normal service and regular re-scoring
+713758758,0,0.00014256297,0,Low,Normal service and regular re-scoring
+773257233,0,0.00014204721,0,Low,Normal service and regular re-scoring
+713000058,0,0.00014201172,0,Low,Normal service and regular re-scoring
+708473133,0,0.0001412561,0,Low,Normal service and regular re-scoring
+718570158,0,0.00014118459,0,Low,Normal service and regular re-scoring
+709231683,0,0.00013965312,0,Low,Normal service and regular re-scoring
+712412958,0,0.00013905887,0,Low,Normal service and regular re-scoring
+716736858,0,0.00013832397,0,Low,Normal service and regular re-scoring
+715132758,0,0.00013811112,0,Low,Normal service and regular re-scoring
+711041508,0,0.00013788401,0,Low,Normal service and regular re-scoring
+720212508,0,0.00013781394,0,Low,Normal service and regular re-scoring
+716461683,0,0.00013664295,0,Low,Normal service and regular re-scoring
+788752833,0,0.00013589112,0,Low,Normal service and regular re-scoring
+719855958,0,0.00013575204,0,Low,Normal service and regular re-scoring
+708542283,0,0.0001355814,0,Low,Normal service and regular re-scoring
+796170933,0,0.0001354177,0,Low,Normal service and regular re-scoring
+714531108,0,0.00013528296,0,Low,Normal service and regular re-scoring
+826061508,0,0.00013492134,0,Low,Normal service and regular re-scoring
+790017858,0,0.0001348452,0,Low,Normal service and regular re-scoring
+714389058,0,0.00013484366,0,Low,Normal service and regular re-scoring
+779514558,0,0.00013413142,0,Low,Normal service and regular re-scoring
+714971583,0,0.00013397713,0,Low,Normal service and regular re-scoring
+716756133,0,0.00013368693,0,Low,Normal service and regular re-scoring
+720927183,0,0.0001335594,0,Low,Normal service and regular re-scoring
+718521258,0,0.00013338045,0,Low,Normal service and regular re-scoring
+757722708,0,0.00013271047,0,Low,Normal service and regular re-scoring
+749571633,0,0.00013250146,0,Low,Normal service and regular re-scoring
+711750183,0,0.00013248403,0,Low,Normal service and regular re-scoring
+793616883,0,0.00013236495,0,Low,Normal service and regular re-scoring
+714647808,0,0.00013228507,0,Low,Normal service and regular re-scoring
+714358008,0,0.00013184735,0,Low,Normal service and regular re-scoring
+756658083,0,0.00013113354,0,Low,Normal service and regular re-scoring
+771356508,0,0.00013023744,0,Low,Normal service and regular re-scoring
+753208833,0,0.00013002376,0,Low,Normal service and regular re-scoring
+718212633,0,0.0001298149,0,Low,Normal service and regular re-scoring
+719391783,0,0.00012899618,0,Low,Normal service and regular re-scoring
+712727283,0,0.00012877188,0,Low,Normal service and regular re-scoring
+717273333,0,0.00012876783,0,Low,Normal service and regular re-scoring
+779353083,0,0.00012875469,0,Low,Normal service and regular re-scoring
+789491058,0,0.00012846687,0,Low,Normal service and regular re-scoring
+716437533,0,0.00012786545,0,Low,Normal service and regular re-scoring
+789143283,0,0.00012758898,0,Low,Normal service and regular re-scoring
+798047583,0,0.00012659933,0,Low,Normal service and regular re-scoring
+721005108,0,0.00012619798,0,Low,Normal service and regular re-scoring
+715341858,0,0.00012520814,0,Low,Normal service and regular re-scoring
+710563458,0,0.0001249093,0,Low,Normal service and regular re-scoring
+710424408,0,0.00012472732,0,Low,Normal service and regular re-scoring
+720844008,0,0.00012421884,0,Low,Normal service and regular re-scoring
+716350008,0,0.00012418686,0,Low,Normal service and regular re-scoring
+816756783,0,0.00012396385,0,Low,Normal service and regular re-scoring
+709479558,0,0.00012363095,0,Low,Normal service and regular re-scoring
+817382958,0,0.0001233013,0,Low,Normal service and regular re-scoring
+708723858,0,0.00012314573,0,Low,Normal service and regular re-scoring
+779486433,0,0.00012272676,0,Low,Normal service and regular re-scoring
+711863433,0,0.00012236813,0,Low,Normal service and regular re-scoring
+789990333,0,0.00012175509,0,Low,Normal service and regular re-scoring
+711422358,0,0.00012088248,0,Low,Normal service and regular re-scoring
+788715483,0,0.00011775111,0,Low,Normal service and regular re-scoring
+778170633,0,0.0001176446,0,Low,Normal service and regular re-scoring
+720413658,0,0.00011757136,0,Low,Normal service and regular re-scoring
+790149483,0,0.000116897165,0,Low,Normal service and regular re-scoring
+754872333,0,0.00011665708,0,Low,Normal service and regular re-scoring
+717954333,0,0.000116519666,0,Low,Normal service and regular re-scoring
+716951658,0,0.000115394374,0,Low,Normal service and regular re-scoring
+757753083,0,0.00011404254,0,Low,Normal service and regular re-scoring
+719523108,0,0.000113761445,0,Low,Normal service and regular re-scoring
+716831508,0,0.00011366743,0,Low,Normal service and regular re-scoring
+789859833,0,0.0001135186,0,Low,Normal service and regular re-scoring
+713935533,0,0.00011347574,0,Low,Normal service and regular re-scoring
+771431133,0,0.00011286505,0,Low,Normal service and regular re-scoring
+772288758,0,0.0001120304,0,Low,Normal service and regular re-scoring
+710971908,0,0.000111078254,0,Low,Normal service and regular re-scoring
+779118708,0,0.00011004245,0,Low,Normal service and regular re-scoring
+714753258,0,0.00010993735,0,Low,Normal service and regular re-scoring
+788997408,0,0.000109856344,0,Low,Normal service and regular re-scoring
+758833758,0,0.00010897835,0,Low,Normal service and regular re-scoring
+788252358,0,0.000108918095,0,Low,Normal service and regular re-scoring
+716805408,0,0.00010867865,0,Low,Normal service and regular re-scoring
+713254983,0,0.00010857714,0,Low,Normal service and regular re-scoring
+780277458,0,0.00010819267,0,Low,Normal service and regular re-scoring
+710135058,0,0.00010807048,0,Low,Normal service and regular re-scoring
+719971458,0,0.00010792147,0,Low,Normal service and regular re-scoring
+813961233,0,0.00010756218,0,Low,Normal service and regular re-scoring
+708244458,0,0.00010752567,0,Low,Normal service and regular re-scoring
+710277183,0,0.000107502914,0,Low,Normal service and regular re-scoring
+757167633,0,0.000107402295,0,Low,Normal service and regular re-scoring
+788930358,0,0.00010728663,0,Low,Normal service and regular re-scoring
+720247158,0,0.00010661689,0,Low,Normal service and regular re-scoring
+789594108,0,0.00010607466,0,Low,Normal service and regular re-scoring
+716742483,0,0.00010581925,0,Low,Normal service and regular re-scoring
+721315233,0,0.00010566216,0,Low,Normal service and regular re-scoring
+771224358,0,0.000105654704,0,Low,Normal service and regular re-scoring
+789304983,0,0.00010559921,0,Low,Normal service and regular re-scoring
+753226158,0,0.00010483588,0,Low,Normal service and regular re-scoring
+721113333,0,0.0001042851,0,Low,Normal service and regular re-scoring
+718178583,0,0.000103996026,0,Low,Normal service and regular re-scoring
+787723758,0,0.00010371744,0,Low,Normal service and regular re-scoring
+711978858,0,0.00010356613,0,Low,Normal service and regular re-scoring
+789666333,0,0.00010318611,0,Low,Normal service and regular re-scoring
+711360783,0,0.00010309553,0,Low,Normal service and regular re-scoring
+712302783,0,0.00010255927,0,Low,Normal service and regular re-scoring
+708846183,0,0.00010242256,0,Low,Normal service and regular re-scoring
+711392508,0,0.00010207729,0,Low,Normal service and regular re-scoring
+719354433,0,0.00010206454,0,Low,Normal service and regular re-scoring
+720422358,0,0.00010195628,0,Low,Normal service and regular re-scoring
+710188308,0,0.000100977115,0,Low,Normal service and regular re-scoring
+709243533,0,0.00010078269,0,Low,Normal service and regular re-scoring
+715311183,0,0.00010076232,0,Low,Normal service and regular re-scoring
+708245808,0,0.00010071381,0,Low,Normal service and regular re-scoring
+715765758,0,0.000100580786,0,Low,Normal service and regular re-scoring
+771081558,0,0.000100444784,0,Low,Normal service and regular re-scoring
+720075558,0,0.00010031058,0,Low,Normal service and regular re-scoring
+714147858,0,9.989935e-05,0,Low,Normal service and regular re-scoring
+717099408,0,9.9874116e-05,0,Low,Normal service and regular re-scoring
+797241108,0,9.956212e-05,0,Low,Normal service and regular re-scoring
+808756458,0,9.911501e-05,0,Low,Normal service and regular re-scoring
+716093133,0,9.837463e-05,0,Low,Normal service and regular re-scoring
+789983133,0,9.7781405e-05,0,Low,Normal service and regular re-scoring
+716498883,0,9.752262e-05,0,Low,Normal service and regular re-scoring
+789271533,0,9.7248485e-05,0,Low,Normal service and regular re-scoring
+779016408,0,9.722419e-05,0,Low,Normal service and regular re-scoring
+802101858,0,9.6364136e-05,0,Low,Normal service and regular re-scoring
+715008858,0,9.630727e-05,0,Low,Normal service and regular re-scoring
+718586133,0,9.6199416e-05,0,Low,Normal service and regular re-scoring
+713151258,0,9.601173e-05,0,Low,Normal service and regular re-scoring
+714155283,0,9.579992e-05,0,Low,Normal service and regular re-scoring
+711069483,0,9.507814e-05,0,Low,Normal service and regular re-scoring
+709087983,0,9.5014875e-05,0,Low,Normal service and regular re-scoring
+780336258,0,9.4962976e-05,0,Low,Normal service and regular re-scoring
+789309558,0,9.454463e-05,0,Low,Normal service and regular re-scoring
+816615633,0,9.430179e-05,0,Low,Normal service and regular re-scoring
+807157833,0,9.363297e-05,0,Low,Normal service and regular re-scoring
+812501358,0,9.3411174e-05,0,Low,Normal service and regular re-scoring
+718291233,0,9.332081e-05,0,Low,Normal service and regular re-scoring
+710794983,0,9.331619e-05,0,Low,Normal service and regular re-scoring
+813338733,0,9.2956485e-05,0,Low,Normal service and regular re-scoring
+771228183,0,9.2935305e-05,0,Low,Normal service and regular re-scoring
+717865008,0,9.2933624e-05,0,Low,Normal service and regular re-scoring
+806189658,0,9.29268e-05,0,Low,Normal service and regular re-scoring
+772661808,0,9.279954e-05,0,Low,Normal service and regular re-scoring
+715459158,0,9.25296e-05,0,Low,Normal service and regular re-scoring
+718441308,0,9.173065e-05,0,Low,Normal service and regular re-scoring
+751283658,0,9.1482834e-05,0,Low,Normal service and regular re-scoring
+711649908,0,9.069059e-05,0,Low,Normal service and regular re-scoring
+712096758,0,9.0302434e-05,0,Low,Normal service and regular re-scoring
+772139433,0,8.965839e-05,0,Low,Normal service and regular re-scoring
+719268333,0,8.895843e-05,0,Low,Normal service and regular re-scoring
+720299283,0,8.890119e-05,0,Low,Normal service and regular re-scoring
+718486608,0,8.87175e-05,0,Low,Normal service and regular re-scoring
+714121983,0,8.800668e-05,0,Low,Normal service and regular re-scoring
+780727833,0,8.763218e-05,0,Low,Normal service and regular re-scoring
+772640808,0,8.723098e-05,0,Low,Normal service and regular re-scoring
+819214233,0,8.6917535e-05,0,Low,Normal service and regular re-scoring
+712828533,0,8.665642e-05,0,Low,Normal service and regular re-scoring
+709061658,0,8.643772e-05,0,Low,Normal service and regular re-scoring
+715019883,0,8.638753e-05,0,Low,Normal service and regular re-scoring
+710838108,0,8.6307016e-05,0,Low,Normal service and regular re-scoring
+709841433,0,8.610799e-05,0,Low,Normal service and regular re-scoring
+772426383,0,8.586782e-05,0,Low,Normal service and regular re-scoring
+716645883,0,8.5506006e-05,0,Low,Normal service and regular re-scoring
+714869958,0,8.546353e-05,0,Low,Normal service and regular re-scoring
+794576058,0,8.499969e-05,0,Low,Normal service and regular re-scoring
+713782608,0,8.455199e-05,0,Low,Normal service and regular re-scoring
+710968008,0,8.426866e-05,0,Low,Normal service and regular re-scoring
+788911458,0,8.4032334e-05,0,Low,Normal service and regular re-scoring
+771935283,0,8.392062e-05,0,Low,Normal service and regular re-scoring
+814593858,0,8.377677e-05,0,Low,Normal service and regular re-scoring
+717443658,0,8.3410494e-05,0,Low,Normal service and regular re-scoring
+709738008,0,8.3209656e-05,0,Low,Normal service and regular re-scoring
+779727558,0,8.309159e-05,0,Low,Normal service and regular re-scoring
+789540108,0,8.297638e-05,0,Low,Normal service and regular re-scoring
+709449333,0,8.297583e-05,0,Low,Normal service and regular re-scoring
+718947558,0,8.2936356e-05,0,Low,Normal service and regular re-scoring
+708212658,0,8.2833765e-05,0,Low,Normal service and regular re-scoring
+717819633,0,8.2619816e-05,0,Low,Normal service and regular re-scoring
+715932708,0,8.2422855e-05,0,Low,Normal service and regular re-scoring
+802449933,0,8.166373e-05,0,Low,Normal service and regular re-scoring
+711126483,0,8.163874e-05,0,Low,Normal service and regular re-scoring
+778567983,0,8.103329e-05,0,Low,Normal service and regular re-scoring
+817337958,0,8.012413e-05,0,Low,Normal service and regular re-scoring
+788802483,0,7.995965e-05,0,Low,Normal service and regular re-scoring
+718737708,0,7.981711e-05,0,Low,Normal service and regular re-scoring
+778686408,0,7.95212e-05,0,Low,Normal service and regular re-scoring
+711648708,0,7.8664256e-05,0,Low,Normal service and regular re-scoring
+780638958,0,7.850157e-05,0,Low,Normal service and regular re-scoring
+714847983,0,7.8491015e-05,0,Low,Normal service and regular re-scoring
+771471708,0,7.829553e-05,0,Low,Normal service and regular re-scoring
+712428333,0,7.812489e-05,0,Low,Normal service and regular re-scoring
+789218433,0,7.769591e-05,0,Low,Normal service and regular re-scoring
+721220583,0,7.76317e-05,0,Low,Normal service and regular re-scoring
+708899283,0,7.750085e-05,0,Low,Normal service and regular re-scoring
+710719683,0,7.720705e-05,0,Low,Normal service and regular re-scoring
+756571983,0,7.6698656e-05,0,Low,Normal service and regular re-scoring
+780865308,0,7.6427415e-05,0,Low,Normal service and regular re-scoring
+720339558,0,7.6279684e-05,0,Low,Normal service and regular re-scoring
+719953383,0,7.5963486e-05,0,Low,Normal service and regular re-scoring
+719532108,0,7.5817516e-05,0,Low,Normal service and regular re-scoring
+719147208,0,7.5264354e-05,0,Low,Normal service and regular re-scoring
+719666283,0,7.522568e-05,0,Low,Normal service and regular re-scoring
+709157133,0,7.4708034e-05,0,Low,Normal service and regular re-scoring
+709175208,0,7.469229e-05,0,Low,Normal service and regular re-scoring
+720595083,0,7.459712e-05,0,Low,Normal service and regular re-scoring
+771359958,0,7.4571515e-05,0,Low,Normal service and regular re-scoring
+710676483,0,7.378338e-05,0,Low,Normal service and regular re-scoring
+710810883,0,7.252342e-05,0,Low,Normal service and regular re-scoring
+789717708,0,7.2470255e-05,0,Low,Normal service and regular re-scoring
+716032233,0,7.185266e-05,0,Low,Normal service and regular re-scoring
+714284358,0,7.171569e-05,0,Low,Normal service and regular re-scoring
+714643983,0,7.161092e-05,0,Low,Normal service and regular re-scoring
+721424583,0,7.1540824e-05,0,Low,Normal service and regular re-scoring
+714199983,0,7.047369e-05,0,Low,Normal service and regular re-scoring
+715235808,0,6.9725e-05,0,Low,Normal service and regular re-scoring
+712682583,0,6.952157e-05,0,Low,Normal service and regular re-scoring
+779412783,0,6.886242e-05,0,Low,Normal service and regular re-scoring
+712815858,0,6.7839246e-05,0,Low,Normal service and regular re-scoring
+716371308,0,6.743098e-05,0,Low,Normal service and regular re-scoring
+771903033,0,6.686703e-05,0,Low,Normal service and regular re-scoring
+773297508,0,6.677241e-05,0,Low,Normal service and regular re-scoring
+709257708,0,6.672117e-05,0,Low,Normal service and regular re-scoring
+711992133,0,6.64482e-05,0,Low,Normal service and regular re-scoring
+718755483,0,6.617288e-05,0,Low,Normal service and regular re-scoring
+715518783,0,6.582735e-05,0,Low,Normal service and regular re-scoring
+826451433,0,6.571013e-05,0,Low,Normal service and regular re-scoring
+721055058,0,6.562477e-05,0,Low,Normal service and regular re-scoring
+718451133,0,6.512157e-05,0,Low,Normal service and regular re-scoring
+770956158,0,6.4721135e-05,0,Low,Normal service and regular re-scoring
+708393633,0,6.46301e-05,0,Low,Normal service and regular re-scoring
+789238683,0,6.440799e-05,0,Low,Normal service and regular re-scoring
+789180933,0,6.410443e-05,0,Low,Normal service and regular re-scoring
+717141858,0,6.357734e-05,0,Low,Normal service and regular re-scoring
+711377808,0,6.354188e-05,0,Low,Normal service and regular re-scoring
+820268358,0,6.335154e-05,0,Low,Normal service and regular re-scoring
+713070033,0,6.325043e-05,0,Low,Normal service and regular re-scoring
+710723958,0,6.323794e-05,0,Low,Normal service and regular re-scoring
+813967983,0,6.31996e-05,0,Low,Normal service and regular re-scoring
+720415833,0,6.305037e-05,0,Low,Normal service and regular re-scoring
+797410983,0,6.2985644e-05,0,Low,Normal service and regular re-scoring
+712011633,0,6.2707026e-05,0,Low,Normal service and regular re-scoring
+778882758,0,6.210584e-05,0,Low,Normal service and regular re-scoring
+709919283,0,6.169077e-05,0,Low,Normal service and regular re-scoring
+755953308,0,6.161363e-05,0,Low,Normal service and regular re-scoring
+716930133,0,6.108645e-05,0,Low,Normal service and regular re-scoring
+758824608,0,6.0957736e-05,0,Low,Normal service and regular re-scoring
+720249183,0,6.08911e-05,0,Low,Normal service and regular re-scoring
+822112383,0,6.0650822e-05,0,Low,Normal service and regular re-scoring
+714400308,0,6.0632436e-05,0,Low,Normal service and regular re-scoring
+712084383,0,6.057788e-05,0,Low,Normal service and regular re-scoring
+804847308,0,6.0368366e-05,0,Low,Normal service and regular re-scoring
+719782458,0,5.9697937e-05,0,Low,Normal service and regular re-scoring
+718739508,0,5.9561236e-05,0,Low,Normal service and regular re-scoring
+713798958,0,5.8849182e-05,0,Low,Normal service and regular re-scoring
+797668983,0,5.875397e-05,0,Low,Normal service and regular re-scoring
+713701533,0,5.8688118e-05,0,Low,Normal service and regular re-scoring
+712840608,0,5.804686e-05,0,Low,Normal service and regular re-scoring
+778224858,0,5.789616e-05,0,Low,Normal service and regular re-scoring
+718020408,0,5.7803038e-05,0,Low,Normal service and regular re-scoring
+804428958,0,5.7794496e-05,0,Low,Normal service and regular re-scoring
+721147383,0,5.767893e-05,0,Low,Normal service and regular re-scoring
+789407958,0,5.7522655e-05,0,Low,Normal service and regular re-scoring
+809937933,0,5.7116307e-05,0,Low,Normal service and regular re-scoring
+720836808,0,5.7032867e-05,0,Low,Normal service and regular re-scoring
+714168183,0,5.6961824e-05,0,Low,Normal service and regular re-scoring
+714842208,0,5.670104e-05,0,Low,Normal service and regular re-scoring
+790006383,0,5.6263674e-05,0,Low,Normal service and regular re-scoring
+720205608,0,5.5770408e-05,0,Low,Normal service and regular re-scoring
+715797783,0,5.5573604e-05,0,Low,Normal service and regular re-scoring
+711391308,0,5.5331886e-05,0,Low,Normal service and regular re-scoring
+708387933,0,5.5197233e-05,0,Low,Normal service and regular re-scoring
+771669183,0,5.4745095e-05,0,Low,Normal service and regular re-scoring
+793015083,0,5.473513e-05,0,Low,Normal service and regular re-scoring
+710310108,0,5.4548997e-05,0,Low,Normal service and regular re-scoring
+711216933,0,5.4222004e-05,0,Low,Normal service and regular re-scoring
+806908608,0,5.4112235e-05,0,Low,Normal service and regular re-scoring
+787514433,0,5.3785647e-05,0,Low,Normal service and regular re-scoring
+718503108,0,5.3760217e-05,0,Low,Normal service and regular re-scoring
+718951683,0,5.3747146e-05,0,Low,Normal service and regular re-scoring
+708712833,0,5.369607e-05,0,Low,Normal service and regular re-scoring
+711208083,0,5.3583484e-05,0,Low,Normal service and regular re-scoring
+779536233,0,5.3581745e-05,0,Low,Normal service and regular re-scoring
+788259558,0,5.334365e-05,0,Low,Normal service and regular re-scoring
+802878408,0,5.32671e-05,0,Low,Normal service and regular re-scoring
+717823383,0,5.30806e-05,0,Low,Normal service and regular re-scoring
+710595783,0,5.240732e-05,0,Low,Normal service and regular re-scoring
+719724933,0,5.228377e-05,0,Low,Normal service and regular re-scoring
+718677858,0,5.218395e-05,0,Low,Normal service and regular re-scoring
+826717533,0,5.2152158e-05,0,Low,Normal service and regular re-scoring
+712714008,0,5.1972085e-05,0,Low,Normal service and regular re-scoring
+769927533,0,5.1874093e-05,0,Low,Normal service and regular re-scoring
+718530258,0,5.170721e-05,0,Low,Normal service and regular re-scoring
+789185508,0,5.1563627e-05,0,Low,Normal service and regular re-scoring
+714259533,0,5.1159543e-05,0,Low,Normal service and regular re-scoring
+709666908,0,5.115208e-05,0,Low,Normal service and regular re-scoring
+718984533,0,5.1015777e-05,0,Low,Normal service and regular re-scoring
+771982083,0,5.0985574e-05,0,Low,Normal service and regular re-scoring
+808753758,0,5.068356e-05,0,Low,Normal service and regular re-scoring
+716512383,0,5.021105e-05,0,Low,Normal service and regular re-scoring
+714046608,0,4.9829825e-05,0,Low,Normal service and regular re-scoring
+713183508,0,4.9244813e-05,0,Low,Normal service and regular re-scoring
+712659408,0,4.9227438e-05,0,Low,Normal service and regular re-scoring
+711004533,0,4.9189242e-05,0,Low,Normal service and regular re-scoring
+713884458,0,4.9105955e-05,0,Low,Normal service and regular re-scoring
+718795083,0,4.8982532e-05,0,Low,Normal service and regular re-scoring
+712423233,0,4.86688e-05,0,Low,Normal service and regular re-scoring
+780684933,0,4.8619677e-05,0,Low,Normal service and regular re-scoring
+717906783,0,4.844556e-05,0,Low,Normal service and regular re-scoring
+719344608,0,4.836229e-05,0,Low,Normal service and regular re-scoring
+709343433,0,4.8336744e-05,0,Low,Normal service and regular re-scoring
+708938508,0,4.8252878e-05,0,Low,Normal service and regular re-scoring
+772207683,0,4.8192313e-05,0,Low,Normal service and regular re-scoring
+715571583,0,4.8042453e-05,0,Low,Normal service and regular re-scoring
+711153783,0,4.7885107e-05,0,Low,Normal service and regular re-scoring
+769189083,0,4.7738977e-05,0,Low,Normal service and regular re-scoring
+720724008,0,4.6804013e-05,0,Low,Normal service and regular re-scoring
+779442783,0,4.647431e-05,0,Low,Normal service and regular re-scoring
+720539583,0,4.6134257e-05,0,Low,Normal service and regular re-scoring
+713686008,0,4.6113277e-05,0,Low,Normal service and regular re-scoring
+770985633,0,4.600957e-05,0,Low,Normal service and regular re-scoring
+709950858,0,4.5994784e-05,0,Low,Normal service and regular re-scoring
+710770383,0,4.5921548e-05,0,Low,Normal service and regular re-scoring
+771507258,0,4.525717e-05,0,Low,Normal service and regular re-scoring
+716891583,0,4.5148583e-05,0,Low,Normal service and regular re-scoring
+771453033,0,4.4914843e-05,0,Low,Normal service and regular re-scoring
+721269108,0,4.470396e-05,0,Low,Normal service and regular re-scoring
+827423433,0,4.46844e-05,0,Low,Normal service and regular re-scoring
+710086308,0,4.448211e-05,0,Low,Normal service and regular re-scoring
+789871233,0,4.447748e-05,0,Low,Normal service and regular re-scoring
+716138958,0,4.43497e-05,0,Low,Normal service and regular re-scoring
+713227233,0,4.4261775e-05,0,Low,Normal service and regular re-scoring
+716780283,0,4.413533e-05,0,Low,Normal service and regular re-scoring
+718337733,0,4.4072407e-05,0,Low,Normal service and regular re-scoring
+718415133,0,4.332693e-05,0,Low,Normal service and regular re-scoring
+770135358,0,4.3237567e-05,0,Low,Normal service and regular re-scoring
+794843883,0,4.321634e-05,0,Low,Normal service and regular re-scoring
+742552683,0,4.3157568e-05,0,Low,Normal service and regular re-scoring
+790164408,0,4.3081414e-05,0,Low,Normal service and regular re-scoring
+719964933,0,4.2695283e-05,0,Low,Normal service and regular re-scoring
+772082208,0,4.2598895e-05,0,Low,Normal service and regular re-scoring
+710982858,0,4.239711e-05,0,Low,Normal service and regular re-scoring
+712208658,0,4.1994237e-05,0,Low,Normal service and regular re-scoring
+810493458,0,4.187235e-05,0,Low,Normal service and regular re-scoring
+717182883,0,4.1798023e-05,0,Low,Normal service and regular re-scoring
+719061933,0,4.1271785e-05,0,Low,Normal service and regular re-scoring
+789541458,0,4.0807005e-05,0,Low,Normal service and regular re-scoring
+710926383,0,4.070071e-05,0,Low,Normal service and regular re-scoring
+715378383,0,4.0609677e-05,0,Low,Normal service and regular re-scoring
+779217333,0,4.046062e-05,0,Low,Normal service and regular re-scoring
+714621183,0,4.0080275e-05,0,Low,Normal service and regular re-scoring
+797638383,0,4.0077564e-05,0,Low,Normal service and regular re-scoring
+713975433,0,4.005582e-05,0,Low,Normal service and regular re-scoring
+708721533,0,3.9840692e-05,0,Low,Normal service and regular re-scoring
+718957083,0,3.9762617e-05,0,Low,Normal service and regular re-scoring
+778356408,0,3.943717e-05,0,Low,Normal service and regular re-scoring
+717856983,0,3.930887e-05,0,Low,Normal service and regular re-scoring
+716546283,0,3.9254028e-05,0,Low,Normal service and regular re-scoring
+798558783,0,3.9148457e-05,0,Low,Normal service and regular re-scoring
+824915208,0,3.88874e-05,0,Low,Normal service and regular re-scoring
+717023508,0,3.8845257e-05,0,Low,Normal service and regular re-scoring
+779305008,0,3.8477458e-05,0,Low,Normal service and regular re-scoring
+819752133,0,3.8398903e-05,0,Low,Normal service and regular re-scoring
+788667408,0,3.775576e-05,0,Low,Normal service and regular re-scoring
+712410858,0,3.7023372e-05,0,Low,Normal service and regular re-scoring
+779707308,0,3.684209e-05,0,Low,Normal service and regular re-scoring
+721115733,0,3.666841e-05,0,Low,Normal service and regular re-scoring
+718640508,0,3.622813e-05,0,Low,Normal service and regular re-scoring
+789105183,0,3.6151447e-05,0,Low,Normal service and regular re-scoring
+709485033,0,3.5914036e-05,0,Low,Normal service and regular re-scoring
+713675658,0,3.5636534e-05,0,Low,Normal service and regular re-scoring
+716332533,0,3.548258e-05,0,Low,Normal service and regular re-scoring
+823578483,0,3.5476587e-05,0,Low,Normal service and regular re-scoring
+716345283,0,3.5044635e-05,0,Low,Normal service and regular re-scoring
+715808808,0,3.5023422e-05,0,Low,Normal service and regular re-scoring
+773332908,0,3.5022083e-05,0,Low,Normal service and regular re-scoring
+715413483,0,3.4708348e-05,0,Low,Normal service and regular re-scoring
+711766758,0,3.465077e-05,0,Low,Normal service and regular re-scoring
+721028283,0,3.4542227e-05,0,Low,Normal service and regular re-scoring
+719453283,0,3.451865e-05,0,Low,Normal service and regular re-scoring
+815104608,0,3.40771e-05,0,Low,Normal service and regular re-scoring
+772105608,0,3.3976925e-05,0,Low,Normal service and regular re-scoring
+708269583,0,3.390879e-05,0,Low,Normal service and regular re-scoring
+797238108,0,3.377779e-05,0,Low,Normal service and regular re-scoring
+796544133,0,3.377653e-05,0,Low,Normal service and regular re-scoring
+771464808,0,3.3611468e-05,0,Low,Normal service and regular re-scoring
+772231233,0,3.343302e-05,0,Low,Normal service and regular re-scoring
+720510333,0,3.3111348e-05,0,Low,Normal service and regular re-scoring
+720419358,0,3.2832508e-05,0,Low,Normal service and regular re-scoring
+716303583,0,3.2779106e-05,0,Low,Normal service and regular re-scoring
+710453283,0,3.2693068e-05,0,Low,Normal service and regular re-scoring
+721165608,0,3.2346386e-05,0,Low,Normal service and regular re-scoring
+718661958,0,3.2161894e-05,0,Low,Normal service and regular re-scoring
+709607733,0,3.2056803e-05,0,Low,Normal service and regular re-scoring
+788864508,0,3.1875577e-05,0,Low,Normal service and regular re-scoring
+771592458,0,3.172192e-05,0,Low,Normal service and regular re-scoring
+716263533,0,3.1692227e-05,0,Low,Normal service and regular re-scoring
+712181658,0,3.1497828e-05,0,Low,Normal service and regular re-scoring
+779405133,0,3.1194148e-05,0,Low,Normal service and regular re-scoring
+801064833,0,3.1169107e-05,0,Low,Normal service and regular re-scoring
+718161708,0,3.1068477e-05,0,Low,Normal service and regular re-scoring
+715363908,0,3.0940777e-05,0,Low,Normal service and regular re-scoring
+714243408,0,3.0924224e-05,0,Low,Normal service and regular re-scoring
+711343233,0,3.0728734e-05,0,Low,Normal service and regular re-scoring
+770778108,0,3.0485216e-05,0,Low,Normal service and regular re-scoring
+718645308,0,3.0396677e-05,0,Low,Normal service and regular re-scoring
+812618883,0,3.0182206e-05,0,Low,Normal service and regular re-scoring
+813905508,0,3.0136243e-05,0,Low,Normal service and regular re-scoring
+712532058,0,3.0123685e-05,0,Low,Normal service and regular re-scoring
+780529908,0,2.9844552e-05,0,Low,Normal service and regular re-scoring
+718875483,0,2.983593e-05,0,Low,Normal service and regular re-scoring
+708757233,0,2.979865e-05,0,Low,Normal service and regular re-scoring
+709938708,0,2.971831e-05,0,Low,Normal service and regular re-scoring
+779327733,0,2.9713774e-05,0,Low,Normal service and regular re-scoring
+712730583,0,2.9647823e-05,0,Low,Normal service and regular re-scoring
+716626008,0,2.962897e-05,0,Low,Normal service and regular re-scoring
+713977308,0,2.930349e-05,0,Low,Normal service and regular re-scoring
+709007883,0,2.9188888e-05,0,Low,Normal service and regular re-scoring
+714917583,0,2.9119907e-05,0,Low,Normal service and regular re-scoring
+718267233,0,2.908333e-05,0,Low,Normal service and regular re-scoring
+771336783,0,2.905738e-05,0,Low,Normal service and regular re-scoring
+711294258,0,2.9048848e-05,0,Low,Normal service and regular re-scoring
+808981608,0,2.8858523e-05,0,Low,Normal service and regular re-scoring
+708469533,0,2.8830847e-05,0,Low,Normal service and regular re-scoring
+716019333,0,2.8684839e-05,0,Low,Normal service and regular re-scoring
+788797983,0,2.861918e-05,0,Low,Normal service and regular re-scoring
+719136183,0,2.860813e-05,0,Low,Normal service and regular re-scoring
+713600958,0,2.8538128e-05,0,Low,Normal service and regular re-scoring
+717995958,0,2.8394874e-05,0,Low,Normal service and regular re-scoring
+740784258,0,2.8387944e-05,0,Low,Normal service and regular re-scoring
+719192808,0,2.8229551e-05,0,Low,Normal service and regular re-scoring
+715354008,0,2.8187505e-05,0,Low,Normal service and regular re-scoring
+813234108,0,2.8184684e-05,0,Low,Normal service and regular re-scoring
+719570733,0,2.8006216e-05,0,Low,Normal service and regular re-scoring
+779403558,0,2.7911934e-05,0,Low,Normal service and regular re-scoring
+714533058,0,2.7811979e-05,0,Low,Normal service and regular re-scoring
+709624533,0,2.7750142e-05,0,Low,Normal service and regular re-scoring
+710888883,0,2.7705613e-05,0,Low,Normal service and regular re-scoring
+719265108,0,2.7373757e-05,0,Low,Normal service and regular re-scoring
+721164483,0,2.7268494e-05,0,Low,Normal service and regular re-scoring
+710691633,0,2.6637548e-05,0,Low,Normal service and regular re-scoring
+716535408,0,2.648794e-05,0,Low,Normal service and regular re-scoring
+768949983,0,2.6463198e-05,0,Low,Normal service and regular re-scoring
+711557508,0,2.6369811e-05,0,Low,Normal service and regular re-scoring
+798011733,0,2.6333495e-05,0,Low,Normal service and regular re-scoring
+709219533,0,2.6168695e-05,0,Low,Normal service and regular re-scoring
+719153433,0,2.6074482e-05,0,Low,Normal service and regular re-scoring
+716004258,0,2.559691e-05,0,Low,Normal service and regular re-scoring
+713985183,0,2.5557201e-05,0,Low,Normal service and regular re-scoring
+806889633,0,2.5542606e-05,0,Low,Normal service and regular re-scoring
+817089408,0,2.5524807e-05,0,Low,Normal service and regular re-scoring
+772323033,0,2.5461522e-05,0,Low,Normal service and regular re-scoring
+779601783,0,2.5378615e-05,0,Low,Normal service and regular re-scoring
+717830583,0,2.534867e-05,0,Low,Normal service and regular re-scoring
+717355533,0,2.5236248e-05,0,Low,Normal service and regular re-scoring
+708511983,0,2.5148316e-05,0,Low,Normal service and regular re-scoring
+715398858,0,2.502418e-05,0,Low,Normal service and regular re-scoring
+794581533,0,2.4899038e-05,0,Low,Normal service and regular re-scoring
+715554708,0,2.4829846e-05,0,Low,Normal service and regular re-scoring
+720015183,0,2.4827004e-05,0,Low,Normal service and regular re-scoring
+769577358,0,2.476975e-05,0,Low,Normal service and regular re-scoring
+713567958,0,2.463108e-05,0,Low,Normal service and regular re-scoring
+708403308,0,2.4606426e-05,0,Low,Normal service and regular re-scoring
+719857008,0,2.4538986e-05,0,Low,Normal service and regular re-scoring
+720008133,0,2.4480152e-05,0,Low,Normal service and regular re-scoring
+717405408,0,2.4235578e-05,0,Low,Normal service and regular re-scoring
+779116158,0,2.4192905e-05,0,Low,Normal service and regular re-scoring
+716159958,0,2.4170353e-05,0,Low,Normal service and regular re-scoring
+714839808,0,2.3940922e-05,0,Low,Normal service and regular re-scoring
+787480158,0,2.3736548e-05,0,Low,Normal service and regular re-scoring
+718026858,0,2.3688493e-05,0,Low,Normal service and regular re-scoring
+720031908,0,2.3670631e-05,0,Low,Normal service and regular re-scoring
+708615183,0,2.330064e-05,0,Low,Normal service and regular re-scoring
+714767508,0,2.3131532e-05,0,Low,Normal service and regular re-scoring
+771499233,0,2.29937e-05,0,Low,Normal service and regular re-scoring
+715964058,0,2.288467e-05,0,Low,Normal service and regular re-scoring
+720411183,0,2.2863924e-05,0,Low,Normal service and regular re-scoring
+717376758,0,2.242904e-05,0,Low,Normal service and regular re-scoring
+789022233,0,2.2211205e-05,0,Low,Normal service and regular re-scoring
+716513358,0,2.2037331e-05,0,Low,Normal service and regular re-scoring
+715572783,0,2.1265996e-05,0,Low,Normal service and regular re-scoring
+714277758,0,2.111945e-05,0,Low,Normal service and regular re-scoring
+714882258,0,2.106735e-05,0,Low,Normal service and regular re-scoring
+714943233,0,2.09549e-05,0,Low,Normal service and regular re-scoring
+720437358,0,2.0798732e-05,0,Low,Normal service and regular re-scoring
+798140283,0,2.0572978e-05,0,Low,Normal service and regular re-scoring
+786546783,0,2.0524027e-05,0,Low,Normal service and regular re-scoring
+715022133,0,2.0510368e-05,0,Low,Normal service and regular re-scoring
+772216833,0,2.0481168e-05,0,Low,Normal service and regular re-scoring
+795155433,0,2.04618e-05,0,Low,Normal service and regular re-scoring
+789523683,0,2.0116164e-05,0,Low,Normal service and regular re-scoring
+710797833,0,2.005925e-05,0,Low,Normal service and regular re-scoring
+712774908,0,2.0021504e-05,0,Low,Normal service and regular re-scoring
+779662308,0,1.9988252e-05,0,Low,Normal service and regular re-scoring
+708331758,0,1.9964402e-05,0,Low,Normal service and regular re-scoring
+710268858,0,1.9809664e-05,0,Low,Normal service and regular re-scoring
+789097833,0,1.9742334e-05,0,Low,Normal service and regular re-scoring
+709411383,0,1.9448038e-05,0,Low,Normal service and regular re-scoring
+711183558,0,1.9444995e-05,0,Low,Normal service and regular re-scoring
+709372608,0,1.9372588e-05,0,Low,Normal service and regular re-scoring
+715774833,0,1.9270801e-05,0,Low,Normal service and regular re-scoring
+718471758,0,1.9154675e-05,0,Low,Normal service and regular re-scoring
+712952283,0,1.9014316e-05,0,Low,Normal service and regular re-scoring
+801037833,0,1.8957717e-05,0,Low,Normal service and regular re-scoring
+718032483,0,1.8829322e-05,0,Low,Normal service and regular re-scoring
+817958733,0,1.8765593e-05,0,Low,Normal service and regular re-scoring
+708402333,0,1.8533623e-05,0,Low,Normal service and regular re-scoring
+718466883,0,1.8482966e-05,0,Low,Normal service and regular re-scoring
+716481408,0,1.8475794e-05,0,Low,Normal service and regular re-scoring
+766381908,0,1.839385e-05,0,Low,Normal service and regular re-scoring
+714738858,0,1.819774e-05,0,Low,Normal service and regular re-scoring
+713904708,0,1.802942e-05,0,Low,Normal service and regular re-scoring
+711148308,0,1.7953464e-05,0,Low,Normal service and regular re-scoring
+709749483,0,1.7876326e-05,0,Low,Normal service and regular re-scoring
+801508383,0,1.7768907e-05,0,Low,Normal service and regular re-scoring
+708098133,0,1.7658109e-05,0,Low,Normal service and regular re-scoring
+721139808,0,1.7651526e-05,0,Low,Normal service and regular re-scoring
+715908558,0,1.758811e-05,0,Low,Normal service and regular re-scoring
+718926258,0,1.71734e-05,0,Low,Normal service and regular re-scoring
+771881283,0,1.7047316e-05,0,Low,Normal service and regular re-scoring
+779643858,0,1.6932747e-05,0,Low,Normal service and regular re-scoring
+708753633,0,1.6853435e-05,0,Low,Normal service and regular re-scoring
+711263058,0,1.6795531e-05,0,Low,Normal service and regular re-scoring
+708205083,0,1.672005e-05,0,Low,Normal service and regular re-scoring
+787472283,0,1.668119e-05,0,Low,Normal service and regular re-scoring
+709791333,0,1.6633154e-05,0,Low,Normal service and regular re-scoring
+710475408,0,1.6518106e-05,0,Low,Normal service and regular re-scoring
+713995233,0,1.6386986e-05,0,Low,Normal service and regular re-scoring
+713453733,0,1.5963742e-05,0,Low,Normal service and regular re-scoring
+788595183,0,1.5912945e-05,0,Low,Normal service and regular re-scoring
+716545383,0,1.5869828e-05,0,Low,Normal service and regular re-scoring
+710462433,0,1.5862277e-05,0,Low,Normal service and regular re-scoring
+720708183,0,1.5779417e-05,0,Low,Normal service and regular re-scoring
+717444558,0,1.5483829e-05,0,Low,Normal service and regular re-scoring
+713205108,0,1.5430747e-05,0,Low,Normal service and regular re-scoring
+714113658,0,1.5319138e-05,0,Low,Normal service and regular re-scoring
+712619808,0,1.5120018e-05,0,Low,Normal service and regular re-scoring
+712253058,0,1.5070311e-05,0,Low,Normal service and regular re-scoring
+790123983,0,1.4913329e-05,0,Low,Normal service and regular re-scoring
+719990358,0,1.4912547e-05,0,Low,Normal service and regular re-scoring
+780076833,0,1.4900535e-05,0,Low,Normal service and regular re-scoring
+716470683,0,1.4879619e-05,0,Low,Normal service and regular re-scoring
+721514883,0,1.456145e-05,0,Low,Normal service and regular re-scoring
+711600033,0,1.4430741e-05,0,Low,Normal service and regular re-scoring
+788820933,0,1.3882868e-05,0,Low,Normal service and regular re-scoring
+712290258,0,1.3877374e-05,0,Low,Normal service and regular re-scoring
+710456658,0,1.3830881e-05,0,Low,Normal service and regular re-scoring
+713709258,0,1.369014e-05,0,Low,Normal service and regular re-scoring
+719801508,0,1.3565195e-05,0,Low,Normal service and regular re-scoring
+779324358,0,1.3511678e-05,0,Low,Normal service and regular re-scoring
+708525108,0,1.3434701e-05,0,Low,Normal service and regular re-scoring
+716385033,0,1.3290967e-05,0,Low,Normal service and regular re-scoring
+710544033,0,1.3262048e-05,0,Low,Normal service and regular re-scoring
+718188858,0,1.3085125e-05,0,Low,Normal service and regular re-scoring
+789325008,0,1.3069797e-05,0,Low,Normal service and regular re-scoring
+711553308,0,1.3000184e-05,0,Low,Normal service and regular re-scoring
+719838558,0,1.2872903e-05,0,Low,Normal service and regular re-scoring
+713948808,0,1.2572872e-05,0,Low,Normal service and regular re-scoring
+714234858,0,1.2508768e-05,0,Low,Normal service and regular re-scoring
+716860233,0,1.2496499e-05,0,Low,Normal service and regular re-scoring
+713418558,0,1.2464708e-05,0,Low,Normal service and regular re-scoring
+810986883,0,1.2401983e-05,0,Low,Normal service and regular re-scoring
+718123608,0,1.2355812e-05,0,Low,Normal service and regular re-scoring
+780253533,0,1.2332457e-05,0,Low,Normal service and regular re-scoring
+715435758,0,1.2161089e-05,0,Low,Normal service and regular re-scoring
+811713408,0,1.2045309e-05,0,Low,Normal service and regular re-scoring
+771020133,0,1.197737e-05,0,Low,Normal service and regular re-scoring
+721399833,0,1.1871386e-05,0,Low,Normal service and regular re-scoring
+816315558,0,1.1546653e-05,0,Low,Normal service and regular re-scoring
+717797658,0,1.1523848e-05,0,Low,Normal service and regular re-scoring
+815515158,0,1.1408008e-05,0,Low,Normal service and regular re-scoring
+795232683,0,1.1218235e-05,0,Low,Normal service and regular re-scoring
+709901058,0,1.1129279e-05,0,Low,Normal service and regular re-scoring
+708886533,0,1.1105255e-05,0,Low,Normal service and regular re-scoring
+708680583,0,1.10648825e-05,0,Low,Normal service and regular re-scoring
+788246958,0,1.102103e-05,0,Low,Normal service and regular re-scoring
+769911858,0,1.088554e-05,0,Low,Normal service and regular re-scoring
+788966958,0,1.08525055e-05,0,Low,Normal service and regular re-scoring
+778377183,0,1.0822058e-05,0,Low,Normal service and regular re-scoring
+778873608,0,1.0821563e-05,0,Low,Normal service and regular re-scoring
+770878458,0,1.067684e-05,0,Low,Normal service and regular re-scoring
+713653983,0,1.05505505e-05,0,Low,Normal service and regular re-scoring
+718477983,0,1.0510742e-05,0,Low,Normal service and regular re-scoring
+717890583,0,1.050545e-05,0,Low,Normal service and regular re-scoring
+711968358,0,1.0427187e-05,0,Low,Normal service and regular re-scoring
+793379058,0,1.03954135e-05,0,Low,Normal service and regular re-scoring
+717972408,0,9.96737e-06,0,Low,Normal service and regular re-scoring
+771630783,0,9.79803e-06,0,Low,Normal service and regular re-scoring
+708338958,0,9.763183e-06,0,Low,Normal service and regular re-scoring
+709477233,0,9.632035e-06,0,Low,Normal service and regular re-scoring
+713152383,0,9.630712e-06,0,Low,Normal service and regular re-scoring
+801056358,0,9.620917e-06,0,Low,Normal service and regular re-scoring
+718009158,0,9.4227125e-06,0,Low,Normal service and regular re-scoring
+720029508,0,9.416217e-06,0,Low,Normal service and regular re-scoring
+712996833,0,9.295597e-06,0,Low,Normal service and regular re-scoring
+711647808,0,9.247753e-06,0,Low,Normal service and regular re-scoring
+712814658,0,9.16718e-06,0,Low,Normal service and regular re-scoring
+805453908,0,9.0636995e-06,0,Low,Normal service and regular re-scoring
+712637283,0,8.844466e-06,0,Low,Normal service and regular re-scoring
+708543258,0,8.615076e-06,0,Low,Normal service and regular re-scoring
+717016833,0,8.553652e-06,0,Low,Normal service and regular re-scoring
+819997983,0,8.500282e-06,0,Low,Normal service and regular re-scoring
+711427458,0,8.434142e-06,0,Low,Normal service and regular re-scoring
+820085808,0,8.412629e-06,0,Low,Normal service and regular re-scoring
+711220683,0,8.401212e-06,0,Low,Normal service and regular re-scoring
+708635058,0,8.304738e-06,0,Low,Normal service and regular re-scoring
+716013858,0,8.282457e-06,0,Low,Normal service and regular re-scoring
+716142858,0,8.23491e-06,0,Low,Normal service and regular re-scoring
+771204108,0,8.218975e-06,0,Low,Normal service and regular re-scoring
+772063308,0,8.0118025e-06,0,Low,Normal service and regular re-scoring
+717296808,0,7.89624e-06,0,Low,Normal service and regular re-scoring
+769676358,0,7.882682e-06,0,Low,Normal service and regular re-scoring
+710512833,0,7.845281e-06,0,Low,Normal service and regular re-scoring
+710744433,0,7.753002e-06,0,Low,Normal service and regular re-scoring
+710825658,0,7.6482875e-06,0,Low,Normal service and regular re-scoring
+713476758,0,7.581875e-06,0,Low,Normal service and regular re-scoring
+788830683,0,7.581759e-06,0,Low,Normal service and regular re-scoring
+780373233,0,7.5585854e-06,0,Low,Normal service and regular re-scoring
+714557583,0,7.4020545e-06,0,Low,Normal service and regular re-scoring
+710831133,0,7.133113e-06,0,Low,Normal service and regular re-scoring
+721247883,0,7.0806072e-06,0,Low,Normal service and regular re-scoring
+737967708,0,6.850638e-06,0,Low,Normal service and regular re-scoring
+781297983,0,6.670001e-06,0,Low,Normal service and regular re-scoring
+713374533,0,6.6691678e-06,0,Low,Normal service and regular re-scoring
+711191808,0,6.5608215e-06,0,Low,Normal service and regular re-scoring
+803587533,0,6.097523e-06,0,Low,Normal service and regular re-scoring
+717112533,0,6.0762895e-06,0,Low,Normal service and regular re-scoring
+721121283,0,5.8822475e-06,0,Low,Normal service and regular re-scoring
+800869758,0,5.6750373e-06,0,Low,Normal service and regular re-scoring
+720674133,0,5.654886e-06,0,Low,Normal service and regular re-scoring
+716586408,0,5.5604237e-06,0,Low,Normal service and regular re-scoring
+718583133,0,5.1790776e-06,0,Low,Normal service and regular re-scoring
+711112683,0,5.033781e-06,0,Low,Normal service and regular re-scoring
+708710283,0,4.9509404e-06,0,Low,Normal service and regular re-scoring
+714407058,0,4.7351236e-06,0,Low,Normal service and regular re-scoring
+801385458,0,4.7270287e-06,0,Low,Normal service and regular re-scoring
+789430083,0,4.7160197e-06,0,Low,Normal service and regular re-scoring
+716176683,0,4.6884456e-06,0,Low,Normal service and regular re-scoring
+714222183,0,4.6280643e-06,0,Low,Normal service and regular re-scoring
+789025083,0,4.55993e-06,0,Low,Normal service and regular re-scoring
+779342958,0,4.4390927e-06,0,Low,Normal service and regular re-scoring
+715233108,0,4.250932e-06,0,Low,Normal service and regular re-scoring
+717483558,0,4.2227935e-06,0,Low,Normal service and regular re-scoring
+708303108,0,4.2044094e-06,0,Low,Normal service and regular re-scoring
+716773533,0,4.0182013e-06,0,Low,Normal service and regular re-scoring
+712642533,0,4.0010327e-06,0,Low,Normal service and regular re-scoring
+787591008,0,3.8799944e-06,0,Low,Normal service and regular re-scoring
+806989008,0,3.8098872e-06,0,Low,Normal service and regular re-scoring
+720281508,0,3.6998467e-06,0,Low,Normal service and regular re-scoring
+752944533,0,3.4755956e-06,0,Low,Normal service and regular re-scoring
+772684833,0,3.3878453e-06,0,Low,Normal service and regular re-scoring
+716230158,0,3.2657927e-06,0,Low,Normal service and regular re-scoring
+714970458,0,3.2504217e-06,0,Low,Normal service and regular re-scoring
+799700208,0,2.8252718e-06,0,Low,Normal service and regular re-scoring
+711516783,0,2.659393e-06,0,Low,Normal service and regular re-scoring
+713111883,0,2.6116295e-06,0,Low,Normal service and regular re-scoring
+718611333,0,2.1331127e-06,0,Low,Normal service and regular re-scoring
+719117433,0,2.1242515e-06,0,Low,Normal service and regular re-scoring
+718996758,0,2.1134972e-06,0,Low,Normal service and regular re-scoring
+709913733,0,1.7581856e-06,0,Low,Normal service and regular re-scoring
+716222808,0,1.6960067e-06,0,Low,Normal service and regular re-scoring
+710482533,0,1.5892992e-06,0,Low,Normal service and regular re-scoring
+711985833,0,1.4826139e-06,0,Low,Normal service and regular re-scoring
